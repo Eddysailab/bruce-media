@@ -1,0 +1,9 @@
+{"slug": "2026-11-30-visa-v-symbol",
+ "pixabay": [{"id": "p1", "type": "photo", "q": "phone apps screen", "n": 5},
+             {"id": "p2", "type": "photo", "q": "credit card payment", "n": 5},
+             {"id": "p3", "type": "photo", "q": "shop owner smiling", "n": 5},
+             {"id": "v1", "type": "video", "q": "tap to pay phone", "n": 4},
+             {"id": "v2", "type": "video", "q": "scrolling phone", "n": 4}],
+ "shots":   [{"id": "s1", "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126"},
+             {"id": "s2", "url": "https://www.creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed/"},
+             {"id": "s3", "url": "https://www.creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design"}]}
