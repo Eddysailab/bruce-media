@@ -1,0 +1,251 @@
+{
+ "slug": "2026-12-04-instagram-ai-label",
+ "job": "jobs/2026-12-04-instagram-ai-label.json",
+ "created": "2026-12-04T11:58:26Z",
+ "credit": "Photos and footage from Pixabay (pixabay.com)",
+ "log": [
+  "p1: 5 photo result(s) for 'woman scrolling phone'",
+  "p2: 5 photo result(s) for 'bakery owner'",
+  "p3: 5 photo result(s) for 'product photography camera'",
+  "v1: 4 video result(s) for 'scrolling smartphone'",
+  "v2: 4 video result(s) for 'shop owner phone'",
+  "s1: screenshot ok (https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)",
+  "s2: screenshot ok (https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/)"
+ ],
+ "files": [
+  {
+   "file": "p1_1.jpg",
+   "type": "photo",
+   "query": "woman scrolling phone",
+   "tags": "girl, shopping bags, standing, talking, on the phone, brick wall, wall, shopping, young woman, female, fashion, style, stylish, stylish woman, outfit, shopping, shopping, shopping, shopping, shopping",
+   "page": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+   "user": "StockSnap",
+   "w": 4624,
+   "h": 2745
+  },
+  {
+   "file": "p1_2.jpg",
+   "type": "photo",
+   "query": "woman scrolling phone",
+   "tags": "receptionists, phone call, hotel, reception, woman, man, work, attention, lobby, employees, professional, company, assistance, hotel, hotel, hotel, hotel, hotel, reception",
+   "page": "https://pixabay.com/photos/receptionists-phone-call-hotel-5975962/",
+   "user": "Rodrigo_SalomonHC",
+   "w": 5000,
+   "h": 3337
+  },
+  {
+   "file": "p1_3.jpg",
+   "type": "photo",
+   "query": "woman scrolling phone",
+   "tags": "smartphone, face, woman, eyes, view, double, third eye, philosophy, hand, reality, virtual, illusion, imagination, self-deception, pretense, desired image, wishful imagination, fiction, mirage, unreality, wish, wrong hope, dream, wore, phone, mobile, camera, portrait, lifestyle, photography, technology, screen, taking photos, cell, samsung, picture, digital, girl, photographer, media, advertisement, smartphone, eyes, double, double, third eye, reality, reality, reality, reality, reality, virtual, virtual, illusion, illusion, imagination, imagination, imagination, phone, mobile, camera, camera, cell, samsung, samsung, samsung, media",
+   "page": "https://pixabay.com/photos/smartphone-face-woman-eyes-view-1445448/",
+   "user": "geralt",
+   "w": 4200,
+   "h": 1871
+  },
+  {
+   "file": "p1_4.jpg",
+   "type": "photo",
+   "query": "woman scrolling phone",
+   "tags": "woman, lying down, on the phone, telephone, hairstyle, pink dress, on the bed, bedroom, bedsheets, girl, happy, pink telephone, vintage, woman on phone, telephone, telephone, telephone, pink dress, pink dress, pink dress, bedroom, bedroom, girl, vintage, vintage, vintage, vintage, vintage",
+   "page": "https://pixabay.com/photos/woman-lying-down-on-the-phone-593134/",
+   "user": "JillWellington",
+   "w": 3840,
+   "h": 5760
+  },
+  {
+   "file": "p1_5.jpg",
+   "type": "photo",
+   "query": "woman scrolling phone",
+   "tags": "woman, smartphone, technology, communication, texting, chatting, using the phone, young woman, daylight, face, female, girl, hands, mobile phone, model, outdoors, caucasian, smartphone, smartphone, texting, texting, texting, texting, texting, chatting, mobile phone, mobile phone",
+   "page": "https://pixabay.com/photos/woman-smartphone-technology-1847044/",
+   "user": "Pexels",
+   "w": 2831,
+   "h": 1883
+  },
+  {
+   "file": "p2_1.jpg",
+   "type": "photo",
+   "query": "bakery owner",
+   "tags": "baker, bakery, woman, smiling, happy, bread, craft, freshly baked, small business, owner, entrepreneur, authentic, commercial, food, product, organic, delicious, successful, natural ingredients, artisan product",
+   "page": "https://pixabay.com/photos/baker-bakery-woman-smiling-happy-10436141/",
+   "user": "erwinbosman",
+   "w": 5504,
+   "h": 3072
+  },
+  {
+   "file": "p2_2.jpg",
+   "type": "photo",
+   "query": "bakery owner",
+   "tags": "woman, bike, sunset, nature, walk, animal, silhouettes, girl, dog, pet, owner, travel, dusk, twilight, backlighting, orange sky, afterglow",
+   "page": "https://pixabay.com/photos/woman-bike-sunset-walk-silhouettes-2711279/",
+   "user": "cocoparisienne",
+   "w": 3318,
+   "h": 1943
+  },
+  {
+   "file": "p2_3.jpg",
+   "type": "photo",
+   "query": "bakery owner",
+   "tags": "new year background, dough, cook, recipe, italian, flour, kitchen, preparation, white, ingredient, bakery, homemade, preparing, cuisine, pastry, bread, baking, pizza, traditional",
+   "page": "https://pixabay.com/photos/new-year-background-dough-cook-943245/",
+   "user": "ClickerHappy",
+   "w": 4227,
+   "h": 2763
+  },
+  {
+   "file": "p2_4.jpg",
+   "type": "photo",
+   "query": "bakery owner",
+   "tags": "girl, dog, pet, friendship, companion, owner, caucasian, blonde, caucasian female, blonde female, canine, nature, domestic dog, doggy, happy, animal, love, woman, cute, puppy",
+   "page": "https://pixabay.com/photos/girl-dog-pet-friendship-companion-5623231/",
+   "user": "ZigmarsBerzins",
+   "w": 5340,
+   "h": 3560
+  },
+  {
+   "file": "p2_5.jpg",
+   "type": "photo",
+   "query": "bakery owner",
+   "tags": "bread, croissant, morning, puff paste, puff pastry, flaky pastry, bakery, breakfast, dessert, sweet, snack, homemade, delicious, cuisine, tasty, pie, bake, pastry, bun, nutrition, delicacy, assortment, puff, brown bread, brown dessert, brown nutrition, brown breakfast, brown morning, bread, bread, bread, bread, bread, croissant, croissant, croissant, croissant, bakery, bakery, breakfast, pastry",
+   "page": "https://pixabay.com/photos/bread-croissant-morning-puff-paste-1284438/",
+   "user": "Pexels",
+   "w": 5472,
+   "h": 3072
+  },
+  {
+   "file": "p3_1.jpg",
+   "type": "photo",
+   "query": "product photography camera",
+   "tags": "advertising, advertising agency, business, camera, composition, digital media, film production, frustration, full frame, lamps, nikon, passion, photo studio, photographer, photographic, photography, product photography, advertising agency, photo studio, photo studio, photo studio, product photography, product photography, product photography, product photography, product photography",
+   "page": "https://pixabay.com/photos/advertising-advertising-agency-1867286/",
+   "user": "Pexels",
+   "w": 4862,
+   "h": 3241
+  },
+  {
+   "file": "p3_2.jpg",
+   "type": "photo",
+   "query": "product photography camera",
+   "tags": "photography, lighting, studio, flower wallpaper, digital photography, product photography, still life photography, lighting equipment, beautiful flowers, tripod, flower background, nature, camera, digital camera, flowers, vase",
+   "page": "https://pixabay.com/photos/photography-lighting-studio-6466671/",
+   "user": "techvaran",
+   "w": 6240,
+   "h": 4160
+  },
+  {
+   "file": "p3_3.jpg",
+   "type": "photo",
+   "query": "product photography camera",
+   "tags": "camera, canyon, lens, 70d, eos, digital, photography, landscape, team, professional, photo, target, zoom, glass, black, view, production, audiovisual, camera, camera, camera, camera, camera, canyon, canyon, canyon, photography, audiovisual, audiovisual, audiovisual",
+   "page": "https://pixabay.com/photos/camera-canyon-lens-70d-eos-5171530/",
+   "user": "danymena88",
+   "w": 6383,
+   "h": 4260
+  },
+  {
+   "file": "p3_4.jpg",
+   "type": "photo",
+   "query": "product photography camera",
+   "tags": "product, photography, camera, branding",
+   "page": "https://pixabay.com/photos/product-photography-camera-branding-9297608/",
+   "user": "WunderlichtFotografie",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p3_5.jpg",
+   "type": "photo",
+   "query": "product photography camera",
+   "tags": "camera, product, floral background, beautiful wallpaper, pink, studio, rose, photography, rose flower, model, background, lightning, portrait, product design, design, art",
+   "page": "https://pixabay.com/photos/camera-product-pink-studio-rose-5305154/",
+   "user": "17067741",
+   "w": 3856,
+   "h": 3856
+  },
+  {
+   "file": "v1_1.mp4",
+   "type": "video",
+   "query": "scrolling smartphone",
+   "tags": "smartphone, scrolling, app, mobile, device, modern, communication, internet, wireless, touchscreen, technology, digital, cellphone, gadget, telephone, using, equipment, hand, cellular, multimedia, smart phone, communicator, screen",
+   "page": "https://pixabay.com/videos/id-3180/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 13
+  },
+  {
+   "file": "v1_2.mp4",
+   "type": "video",
+   "query": "scrolling smartphone",
+   "tags": "iphone, smartphone, scrolling, mobile, device, technology, cellphone, smart phone, mobile device, mobile phones, digital technology, screen",
+   "page": "https://pixabay.com/videos/id-736/",
+   "user": "elchao",
+   "seconds": 14
+  },
+  {
+   "file": "v1_3.mp4",
+   "type": "video",
+   "query": "scrolling smartphone",
+   "tags": "phone, app, touch screen, mobile phone, smartphone, communication, scrolling, mobile, screen, digital, technology, contact, wireless, call, internet, modern, communicate, connection, web page",
+   "page": "https://pixabay.com/videos/id-64594/",
+   "user": "Josh_Malic",
+   "seconds": 17
+  },
+  {
+   "file": "v1_4.mp4",
+   "type": "video",
+   "query": "scrolling smartphone",
+   "tags": "smartphone, touch screen, navigation, touch control, scrolling, hands, finders, man, male, navigate, mobile, phone, device, electronics",
+   "page": "https://pixabay.com/videos/id-1110/",
+   "user": "DistillVideos",
+   "seconds": 7
+  },
+  {
+   "file": "v2_1.mp4",
+   "type": "video",
+   "query": "shop owner phone",
+   "tags": "woman, card, shopping, communication, smartphone, phone, female, hand, job, lifestyle",
+   "page": "https://pixabay.com/videos/id-83865/",
+   "user": "SYG_Anime",
+   "seconds": 8
+  },
+  {
+   "file": "v2_2.mp4",
+   "type": "video",
+   "query": "shop owner phone",
+   "tags": "woman, phone, business, casual, cheerful, customer, female, beautiful wallpaper, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+   "page": "https://pixabay.com/videos/id-154833/",
+   "user": "Amorn_mimi",
+   "seconds": 7
+  },
+  {
+   "file": "v2_3.mp4",
+   "type": "video",
+   "query": "shop owner phone",
+   "tags": "woman, phone, business, casual, beautiful wallpaper, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+   "page": "https://pixabay.com/videos/id-154835/",
+   "user": "Amorn_mimi",
+   "seconds": 12
+  },
+  {
+   "file": "v2_4.mp4",
+   "type": "video",
+   "query": "shop owner phone",
+   "tags": "woman, phone, beautiful wallpaper, business, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, young, asian, arm, background, confident, corporate, face, lady, person",
+   "page": "https://pixabay.com/videos/id-154830/",
+   "user": "Amorn_mimi",
+   "seconds": 15
+  },
+  {
+   "file": "s1.jpg",
+   "type": "shot",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content | TechCrunch"
+  },
+  {
+   "file": "s2.jpg",
+   "type": "shot",
+   "url": "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/",
+   "title": "Instagram Bars Unlabeled Realistic AI Content From Recommendations"
+  }
+ ]
+}
