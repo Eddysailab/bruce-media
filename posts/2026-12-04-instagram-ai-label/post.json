@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-04",
+ "format": "REEL",
+ "topic": "Instagram limits reach of unlabeled realistic AI content",
+ "keyword": "LABEL",
+ "spec": {
+  "tag": "Instagram AI",
+  "scenes": [
+   {
+    "kind": "hook",
+    "media": "engine/.cache/media/2026-12-04-instagram-ai-label/v1_3.mp4",
+    "logo": "instagram",
+    "kicker": "New from Instagram, Dec 2",
+    "title": "Fake photos can now cost you reach",
+    "accent": "cost you reach",
+    "say": "Post AI photos that look real, and Instagram may stop showing them to new customers."
+   },
+   {
+    "kind": "sources",
+    "say": "On December second, Instagram said realistic AI images without an AI label won't be recommended to new people.",
+    "items": [
+     {
+      "publication": "TechCrunch",
+      "domain": "techcrunch.com",
+      "date": "Dec 2, 2026",
+      "headline": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "accent": "realistic AI-generated"
+     },
+     {
+      "publication": "Net Influencer",
+      "domain": "netinfluencer.com",
+      "date": "Dec 2, 2026",
+      "headline": "Instagram Bars Unlabeled Realistic AI Content From Recommendations",
+      "accent": "From Recommendations"
+     }
+    ]
+   },
+   {
+    "kind": "shot",
+    "media": "engine/.cache/media/2026-12-04-instagram-ai-label/s2.jpg",
+    "publication": "Net Influencer",
+    "date": "Dec 2, 2026",
+    "logo": "instagram",
+    "say": "Keep skipping the label, and every post on your account can lose that reach, even the real ones."
+   },
+   {
+    "kind": "point",
+    "media": "engine/.cache/media/2026-12-04-instagram-ai-label/p2_1.jpg",
+    "layout": "split",
+    "focus": "50% 30%",
+    "icon": "alert-triangle",
+    "title": "One fake cake. Whole page muted.",
+    "accent": "Whole page muted.",
+    "say": "Picture a bakery posting an AI cake it never baked. Strangers may stop seeing it, then the whole page."
+   },
+   {
+    "kind": "point",
+    "media": "engine/.cache/media/2026-12-04-instagram-ai-label/p3_2.jpg",
+    "icon": "camera",
+    "title": "Label it, or shoot it real",
+    "accent": "shoot it real",
+    "say": "So this week, turn on the AI label when a post uses AI. Or better, shoot your real products."
+   },
+   {
+    "kind": "cta",
+    "title": "Real visuals strangers still get to see.",
+    "accent": "still get to see.",
+    "keyword": "LABEL",
+    "say": "We build real brand visuals for Black-owned businesses. DM us Label."
+   }
+  ]
+ },
+ "caption": "Instagram AI label checklist: 4 things Black-owned businesses should check before posting another realistic AI photo.\n\nOn December 2, 2026, Instagram said realistic AI images and videos posted without an AI label will no longer be recommended to new audiences in places like Explore and suggested Reels. Accounts that keep skipping the label can lose recommendations on every post, even the real ones. TechCrunch and Net Influencer both reported the change. Cartoons, digital art and small edits like color correction don't need a label.\n\nBefore your next post:\n1. Ask if a stranger could mistake the image for a real photo. If yes, label it.\n2. Watch for Instagram's notice before you publish. It flags files that carry AI signals.\n3. If a post gets flagged by mistake, request a review.\n4. Build a bank of real product and team photos with one consistent look.\n\nCustomers want to see the cake you actually baked. Real photos give them that.\n\nAt Blackwell Graphics we build brand identities, logos, websites and real brand visuals for Black-owned businesses. DM us \"LABEL\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSave this, or send it to an owner who uses AI for their posts.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #InstagramAlgorithm #SmallBusinessMarketing #SmallBusinessBranding",
+ "caption_drafts": {
+  "checklist (published)": "Instagram AI label checklist: 4 things Black-owned businesses should check before posting another realistic AI photo.\n\nOn December 2, 2026, Instagram said realistic AI images and videos posted without an AI label will no longer be recommended to new audiences in places like Explore and suggested Reels. Accounts that keep skipping the label can lose recommendations on every post, even the real ones. TechCrunch and Net Influencer both reported the change. Cartoons, digital art and small edits like color correction don't need a label.\n\nBefore your next post:\n1. Ask if a stranger could mistake the image for a real photo. If yes, label it.\n2. Watch for Instagram's notice before you publish. It flags files that carry AI signals.\n3. If a post gets flagged by mistake, request a review.\n4. Build a bank of real product and team photos with one consistent look.\n\nCustomers want to see the cake you actually baked. Real photos give them that.\n\nAt Blackwell Graphics we build brand identities, logos, websites and real brand visuals for Black-owned businesses. DM us \"LABEL\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSave this, or send it to an owner who uses AI for their posts.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #InstagramAlgorithm #SmallBusinessMarketing #SmallBusinessBranding",
+  "explainer": "Instagram's new AI label rule matters for every small business and Black-owned business that posts AI images.\n\nOn December 2, 2026, Instagram announced that realistic AI images and videos without an AI label won't be recommended to new audiences. Your followers can still see them, but strangers on Explore and suggested Reels won't. Accounts that keep posting unlabeled AI content can lose recommendations across the whole profile.\n\nInstagram will notify creators before posting when a file carries AI signals, and creators can add the label or request a review. Cartoons and digital art are exempt.\n\nAt Blackwell Graphics we build real brand visuals, logos and websites for Black-owned businesses. DM us \"LABEL\" or visit blackwellgraphics.com (link in bio).\n\nSend this to an owner who posts AI photos.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #InstagramAlgorithm #SmallBusinessMarketing #SmallBusinessBranding",
+  "provocation": "Is that AI product photo quietly hiding your small business from new customers on Instagram?\n\nSince December 2, 2026, Instagram stops recommending realistic AI images and videos that don't carry an AI label. Picture two bakeries. One posts the cake it actually baked. The other posts a perfect AI cake it never made, with no label. Only the first one keeps showing up for strangers. Keep skipping the label and the whole page can drop out of recommendations.\n\nAt Blackwell Graphics we help Black-owned businesses build real brand visuals people trust. DM us \"LABEL\" or visit blackwellgraphics.com (link in bio).\n\nSave this before your next post.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #InstagramAlgorithm #SmallBusinessMarketing #SmallBusinessBranding"
+ },
+ "alt_text": "Motion graphics explainer about Instagram's new AI label rule, which stops recommending unlabeled realistic AI images, showing articles from TechCrunch and Net Influencer, ending with a DM LABEL button.",
+ "sources": [
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/",
+  "https://dataconomy.com/2026/12/03/instagram-limits-reach-of-unlabeled-realistic-ai-content/",
+  "https://www.androidheadlines.com/2026/12/instagram-restricts-unlabeled-ai-content-from-appearing-in-recommendations.html"
+ ]
+}
