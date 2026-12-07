@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-07",
+ "format": "REEL",
+ "topic": "Google AI Search Skips Homepages",
+ "keyword": "PAGE",
+ "spec": {
+  "tag": "Google AI Search",
+  "scenes": [
+   {
+    "kind": "hook",
+    "media": "engine/.cache/media/2026-12-07-ai-search-homepage/v1_4.mp4",
+    "logo": "google",
+    "kicker": "New 143-site study, Dec 3",
+    "title": "Google's AI is skipping your homepage",
+    "accent": "skipping",
+    "say": "Google's AI answers now send customers to websites. Just rarely to your homepage."
+   },
+   {
+    "kind": "sources",
+    "say": "Siege Media, a search agency, studied its clients' Google data. AI links won more clicks than regular results on every page type except homepages.",
+    "items": [
+     {
+      "publication": "Siege Media",
+      "domain": "siegemedia.com",
+      "date": "Dec 3, 2026",
+      "headline": "Google AI CTR by Industry and Page Type [143-Site Study]",
+      "accent": "Page Type"
+     },
+     {
+      "publication": "Search Engine Journal",
+      "domain": "searchenginejournal.com",
+      "date": "Dec 7, 2026",
+      "headline": "Google AI CTR Beat Regular CTR By Page Type, Except On Homepages",
+      "accent": "Except On Homepages"
+     }
+    ]
+   },
+   {
+    "kind": "stat",
+    "media": "engine/.cache/media/2026-12-07-ai-search-homepage/p2_5.jpg",
+    "big": "14%",
+    "label": "fewer clicks from regular Google results",
+    "source": "Siege Media, Dec 2026",
+    "say": "Meanwhile, regular Google clicks fell fourteen percent at the typical site this fall."
+   },
+   {
+    "kind": "point",
+    "media": "engine/.cache/media/2026-12-07-ai-search-homepage/p4_2.jpg",
+    "layout": "split",
+    "icon": "alert-triangle",
+    "title": "One page can't answer everything",
+    "accent": "everything",
+    "say": "Picture a salon with a one page site. Someone asks Google about silk press prices, and the AI links a salon with a page for it."
+   },
+   {
+    "kind": "point",
+    "media": "engine/.cache/media/2026-12-07-ai-search-homepage/p1_1.jpg",
+    "icon": "file-text",
+    "title": "One page per real question",
+    "accent": "real question",
+    "say": "So this week, list the questions customers ask most, and give each its own page."
+   },
+   {
+    "kind": "cta",
+    "title": "Pages Google's AI wants to link.",
+    "accent": "wants to link.",
+    "keyword": "PAGE",
+    "say": "We design websites built that way for Black-owned businesses. DM us Page."
+   }
+  ]
+ },
+ "caption": "Google AI search checklist: 4 pages every Black-owned small business website needs, now that Google's AI rarely sends clicks to homepages.\n\nOn December 3, Siege Media, a search marketing agency, published a study of 143 client and partner websites using Google Search Console data. Links in Google's AI Overviews and AI Mode got more clicks than regular results on blog posts, guides, service and category pages. Homepages were the one exception. From summer to fall, regular web search clicks fell 14% at the typical site, while AI clicks rose 1%. Google started showing AI click data in Search Console on December 1.\n\nHere's what to build first:\n1. A page for each service, with prices or a clear way to get a quote.\n2. An answers page for the questions customers ask you every week.\n3. A page for your city or neighborhood, written the way people search.\n4. A guide or comparison only someone in your trade could write.\n\nYour homepage still matters for people who search your name. These pages catch everyone else.\n\nAt Blackwell Graphics we design branding and websites for Black-owned businesses, built page by page for how people search now. DM us \"PAGE\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSave this, or send it to a business owner with a one-page website.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #AISearch #SEOTips #WebDesign",
+ "caption_drafts": {
+  "checklist (published)": "Google AI search checklist: 4 pages every Black-owned small business website needs, now that Google's AI rarely sends clicks to homepages.\n\nOn December 3, Siege Media, a search marketing agency, published a study of 143 client and partner websites using Google Search Console data. Links in Google's AI Overviews and AI Mode got more clicks than regular results on blog posts, guides, service and category pages. Homepages were the one exception. From summer to fall, regular web search clicks fell 14% at the typical site, while AI clicks rose 1%. Google started showing AI click data in Search Console on December 1.\n\nHere's what to build first:\n1. A page for each service, with prices or a clear way to get a quote.\n2. An answers page for the questions customers ask you every week.\n3. A page for your city or neighborhood, written the way people search.\n4. A guide or comparison only someone in your trade could write.\n\nYour homepage still matters for people who search your name. These pages catch everyone else.\n\nAt Blackwell Graphics we design branding and websites for Black-owned businesses, built page by page for how people search now. DM us \"PAGE\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSave this, or send it to a business owner with a one-page website.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #AISearch #SEOTips #WebDesign",
+  "explainer": "Google AI search is changing which page of your small business website gets the click, and for Black-owned businesses with one-page sites, that matters.\n\nOn December 3, Siege Media published a 143-site study of Google Search Console data. Google's AI Overviews and AI Mode links beat regular results on clicks for every page type except homepages. Regular web clicks fell 14% at the typical site from summer to fall.\n\nThe homepage still wins when people search your name. For everything else, AI links to the page that answers the question. At Blackwell Graphics we build websites for Black-owned businesses with a page for every real question. DM us \"PAGE\" or visit blackwellgraphics.com (link in bio).\n\nSend this to a business owner who needs it.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #AISearch #SEOTips #WebDesign",
+  "provocation": "If Google's AI answered a customer's question today, which page of your small business website would it link to?\n\nA December 3 study from Siege Media looked at 143 websites. Google's AI links got more clicks than regular results on blog posts, guides and service pages. Homepages were the one exception. Regular web clicks fell 14% at the typical site this fall.\n\nSo a salon with one page loses the silk press question to the salon down the street that has a page for it.\n\nAt Blackwell Graphics we design websites for Black-owned businesses built for how people search now. DM us \"PAGE\" or visit blackwellgraphics.com (link in bio).\n\nSave this for your next website update.\n\nFootage: Pixabay\n\n#BlackBusinessOwners #SupportBlackBusiness #AISearch #SEOTips #WebDesign"
+ },
+ "alt_text": "Motion graphics explainer about Google AI search, showing a Siege Media study and a Search Engine Journal article that found Google's AI sends clicks to inner pages more than homepages, ending with a DM PAGE button.",
+ "sources": [
+  "https://www.siegemedia.com/research/google-ai-ctr",
+  "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
+  "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
+  "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/"
+ ]
+}
