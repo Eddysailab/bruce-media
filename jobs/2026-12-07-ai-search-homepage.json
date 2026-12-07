@@ -1,0 +1,9 @@
+{"slug": "2026-12-07-ai-search-homepage",
+ "pixabay": [{"id": "p1", "type": "photo", "q": "woman typing laptop", "n": 5},
+             {"id": "p2", "type": "photo", "q": "phone google search", "n": 5},
+             {"id": "p3", "type": "photo", "q": "salon owner", "n": 5},
+             {"id": "p4", "type": "photo", "q": "laptop website design", "n": 5},
+             {"id": "v1", "type": "video", "q": "typing laptop", "n": 4},
+             {"id": "v2", "type": "video", "q": "scrolling smartphone", "n": 4}],
+ "shots":   [{"id": "s1", "url": "https://www.siegemedia.com/research/google-ai-ctr"},
+             {"id": "s2", "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/"}]}
