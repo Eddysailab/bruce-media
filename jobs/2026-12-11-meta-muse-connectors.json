@@ -1,0 +1,8 @@
+{"slug": "2026-12-11-meta-muse-connectors",
+ "pixabay": [{"id": "p1", "type": "photo", "q": "woman laptop small business", "n": 5},
+             {"id": "p2", "type": "photo", "q": "shop owner phone", "n": 5},
+             {"id": "p3", "type": "photo", "q": "boutique owner", "n": 5},
+             {"id": "v1", "type": "video", "q": "typing laptop", "n": 4},
+             {"id": "v2", "type": "video", "q": "woman phone business", "n": 4}],
+ "shots": [{"id": "s1", "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/"},
+           {"id": "s2", "url": "https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/"}]}
