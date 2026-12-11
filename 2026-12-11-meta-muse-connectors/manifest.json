@@ -1,0 +1,221 @@
+{
+ "slug": "2026-12-11-meta-muse-connectors",
+ "job": "jobs/2026-12-11-meta-muse-connectors.json",
+ "created": "2026-12-11T12:03:17Z",
+ "credit": "Photos and footage from Pixabay (pixabay.com)",
+ "log": [
+  "p1: 5 photo result(s) for 'woman laptop small business'",
+  "p2: 2 photo result(s) for 'shop owner phone'",
+  "p3: 5 photo result(s) for 'boutique owner'",
+  "v1: 4 video result(s) for 'typing laptop'",
+  "v2: 4 video result(s) for 'woman phone business'",
+  "s1: screenshot ok (https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/)",
+  "s2: screenshot ok (https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/)"
+ ],
+ "files": [
+  {
+   "file": "p1_1.jpg",
+   "type": "photo",
+   "query": "woman laptop small business",
+   "tags": "student, typing, keyboard, text, woman, startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, women, girls, screen, digital, electronic, pc, modern, student, business, business, business, business, students, office, work, work, work, work, marketing, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
+   "page": "https://pixabay.com/photos/student-typing-keyboard-text-woman-849822/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "p1_2.jpg",
+   "type": "photo",
+   "query": "woman laptop small business",
+   "tags": "office, business, accountant, accounting, notebook, mobile phone, smart phone, keyboard, woman, laptop, technology, office, office, business, business, business, business, business, accounting, mobile phone, laptop, laptop, laptop, technology, technology, technology",
+   "page": "https://pixabay.com/photos/office-business-accountant-620822/",
+   "user": "Firmbee",
+   "w": 4288,
+   "h": 2848
+  },
+  {
+   "file": "p1_3.jpg",
+   "type": "photo",
+   "query": "woman laptop small business",
+   "tags": "student, typing, keyboard, text, woman, startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, women, girls, screen, digital, electronic, pc, modern, student, student, typing, business, business, students, office, work, marketing, computer, computer, computer, computer, internet, laptop, laptop, laptop, laptop, laptop, women, women",
+   "page": "https://pixabay.com/photos/student-typing-keyboard-text-woman-849828/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "p1_4.jpg",
+   "type": "photo",
+   "query": "woman laptop small business",
+   "tags": "student, woman, startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, women, girls, screen, digital, electronic, pc, modern, student, student, business, business, students, office, office, marketing, marketing, computer, computer, computer, computer, internet, laptop, laptop, laptop, laptop, laptop, web, women",
+   "page": "https://pixabay.com/photos/student-woman-startup-business-849821/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2092
+  },
+  {
+   "file": "p1_5.jpg",
+   "type": "photo",
+   "query": "woman laptop small business",
+   "tags": "entrepreneur, startup, woman, macbook, laptop, planning, business, businesswoman, young, working, freelance, freelancer, notepad, notebook, sitting, couch, write, writing, work from home, entrepreneur, laptop, planning, writing, writing, writing, writing, writing",
+   "page": "https://pixabay.com/photos/entrepreneur-startup-woman-macbook-593357/",
+   "user": "StartupStockPhotos",
+   "w": 4928,
+   "h": 3264
+  },
+  {
+   "file": "p2_1.jpg",
+   "type": "photo",
+   "query": "shop owner phone",
+   "tags": "girl, shopping bags, standing, talking, on the phone, brick wall, wall, shopping, young woman, female, fashion, style, stylish, stylish woman, outfit, shopping, shopping, shopping, shopping, shopping",
+   "page": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+   "user": "StockSnap",
+   "w": 4624,
+   "h": 2745
+  },
+  {
+   "file": "p2_2.jpg",
+   "type": "photo",
+   "query": "shop owner phone",
+   "tags": "woman, entrepreneur, owner, business, shop, store, clothing, manager, saleswoman, retail, sales, small business, retail, small business, small business, small business, small business, small business",
+   "page": "https://pixabay.com/photos/woman-entrepreneur-owner-business-5467838/",
+   "user": "Tumisu",
+   "w": 7360,
+   "h": 4912
+  },
+  {
+   "file": "p3_1.jpg",
+   "type": "photo",
+   "query": "boutique owner",
+   "tags": "woman, bike, sunset, nature, walk, animal, silhouettes, girl, dog, pet, owner, travel, dusk, twilight, backlighting, orange sky, afterglow",
+   "page": "https://pixabay.com/photos/woman-bike-sunset-walk-silhouettes-2711279/",
+   "user": "cocoparisienne",
+   "w": 3318,
+   "h": 1943
+  },
+  {
+   "file": "p3_2.jpg",
+   "type": "photo",
+   "query": "boutique owner",
+   "tags": "apparel, boutique, bags, shoes, shop, store, shopping, retail, fashion, luxury, shelves, showcase, shop, shop, store, store, shopping, shopping, shopping, shopping, shopping, retail, fashion, fashion, fashion",
+   "page": "https://pixabay.com/photos/apparel-boutique-bags-shoes-shop-1850804/",
+   "user": "Pexels",
+   "w": 4000,
+   "h": 2761
+  },
+  {
+   "file": "p3_3.jpg",
+   "type": "photo",
+   "query": "boutique owner",
+   "tags": "girl, nature, dog, pet, friendship, companion, owner, caucasian, blonde, caucasian female, blonde female, canine, domestic dog, doggy, happy, animal, love, woman, cute, puppy",
+   "page": "https://pixabay.com/photos/girl-dog-pet-friendship-companion-5623231/",
+   "user": "ZigmarsBerzins",
+   "w": 5340,
+   "h": 3560
+  },
+  {
+   "file": "p3_4.jpg",
+   "type": "photo",
+   "query": "boutique owner",
+   "tags": "puppy, sleeping, pet, owner, adorable, animal, canine, cute, dog, nature, sleep, sleeping puppy, asleep, portrait",
+   "page": "https://pixabay.com/photos/puppy-sleeping-pet-owner-adorable-1850276/",
+   "user": "Pexels",
+   "w": 5181,
+   "h": 3454
+  },
+  {
+   "file": "p3_5.jpg",
+   "type": "photo",
+   "query": "boutique owner",
+   "tags": "bulldog, puppy, pet, owner, woman, sleep, sleeping, asleep, sleeping dog, animal, canine, cute, dog, hands, nature, relax, stroking",
+   "page": "https://pixabay.com/photos/bulldog-puppy-pet-owner-woman-1846380/",
+   "user": "Pexels",
+   "w": 4746,
+   "h": 3164
+  },
+  {
+   "file": "v1_1.mp4",
+   "type": "video",
+   "query": "typing laptop",
+   "tags": "keyboard, typing, finger, hand, computer, laptop, close-up, technology, office, work, input, text, data, internet, communication, business, computer-keyboard, writing, digital, desktop, productivity",
+   "page": "https://pixabay.com/videos/id-10822/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 12
+  },
+  {
+   "file": "v1_2.mp4",
+   "type": "video",
+   "query": "typing laptop",
+   "tags": "woman, student, laptop, typing, study, homework, education, learning, home, interior, table, armchair, electric fan, concentration, computer, window, daylight, work, remote work, vintage, green, sitting",
+   "page": "https://pixabay.com/videos/id-1028/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 12
+  },
+  {
+   "file": "v1_3.mp4",
+   "type": "video",
+   "query": "typing laptop",
+   "tags": "woman, office, work, computer, laptop, typing, paperwork, folder, standing, walking, coworker, workplace, business, desk, office-chair, teamwork, professional, indoors, daylight, open-plan-office",
+   "page": "https://pixabay.com/videos/id-27092/",
+   "user": "chuduyen215",
+   "seconds": 21
+  },
+  {
+   "file": "v1_4.mp4",
+   "type": "video",
+   "query": "typing laptop",
+   "tags": "laptop, computer, typing, hand, keyboard, coffee, mug, smartphone, desk, wooden desk, home office, remote work, work, business, technology, electronic device, productivity, writing, workspace, closing, indoors",
+   "page": "https://pixabay.com/videos/id-197/",
+   "user": "Life-Of-Vids",
+   "seconds": 36
+  },
+  {
+   "file": "v2_1.mp4",
+   "type": "video",
+   "query": "woman phone business",
+   "tags": "office, woman, businesswoman, computer, telephone, phone-call, desk, workplace, professional, employee, working, sitting, monitor, business, corporate, blurred, window, modern, indoor, communication",
+   "page": "https://pixabay.com/videos/id-7269/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 16
+  },
+  {
+   "file": "v2_2.mp4",
+   "type": "video",
+   "query": "woman phone business",
+   "tags": "woman, businesswoman, smartphone, earphone, music, listening, walking, smiling, dancing, office, corridor, business, professional, blazer, blue blouse, mobile phone, technology, movement, indoors, daylight",
+   "page": "https://pixabay.com/videos/id-83866/",
+   "user": "SYG_Anime",
+   "seconds": 20
+  },
+  {
+   "file": "v2_3.mp4",
+   "type": "video",
+   "query": "woman phone business",
+   "tags": "woman, smartphone, education, navigation, lifestyle, mobile, money safe, store, freelance, typing, management, electronic device, business, technology, online, marketing, work, success, fashion",
+   "page": "https://pixabay.com/videos/id-130652/",
+   "user": "SYG_Anime",
+   "seconds": 16
+  },
+  {
+   "file": "v2_4.mp4",
+   "type": "video",
+   "query": "woman phone business",
+   "tags": "woman, businesswoman, professional, smartphone, mobile phone, staircase, sitting, browsing, fatigue, tired, rest, exhaustion, glasses, blazer, office, indoor, work break, communication, technology, modern architecture",
+   "page": "https://pixabay.com/videos/id-83870/",
+   "user": "SYG_Anime",
+   "seconds": 21
+  },
+  {
+   "file": "s1.jpg",
+   "type": "shot",
+   "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
+   "title": "Meta adds new connectors to Muse for Small Business | Social Media Today"
+  },
+  {
+   "file": "s2.jpg",
+   "type": "shot",
+   "url": "https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/",
+   "title": "PYMNTS | Meta Connects Muse to 7 More Business Apps"
+  }
+ ]
+}
