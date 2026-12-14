@@ -4,7 +4,9 @@
 Usage: python3 engine/reel.py spec.json posts/YYYY-MM-DD-slug [--preview]
   --preview  QC contact sheet, cover and audio only, skip the full video
 
-Run engine/setup_reel.sh once per session first (voice model, logo and icon libraries).
+Run engine/setup_reel.sh once per session first (logo and icon libraries).
+Narration: make the Charon voice first (engine/voice_charon.py in the Composio workbench), then
+bash engine/get_voice.sh SLUG, where SLUG is the posts/ folder name.
 
 spec.json:
 {"tag": "Yelp AI",
@@ -41,9 +43,10 @@ SR = 24000
 MIN_S, MAX_S = 30.0, 40.0
 GAP = 0.22           # breath after each scene's narration
 SFX_LEVEL = 0.35     # sound effects at 35% (Eddy, Nov 6: another 50% quieter; was 0.7 from Oct 24)
-VOICE = "af_bella"   # narrator: Kokoro Bella, American female (Eddy, Nov 2 2026; replaced am_onyx)
-SPEED = 1.1          # Bella's pace for reels
-WPS = 3.2            # Bella's spoken words per second at SPEED, for length advice
+VOICE = "Charon"     # narrator: Gemini TTS voice Charon, deep male (Eddy, chosen Nov 29 2026, wired in Dec 14 2026; replaced Kokoro af_bella)
+SPEED = 1.0          # Charon speaks at its natural pace
+WPS = 2.9            # Charon's spoken words per second, for length advice
+KOKORO_VOICE, KOKORO_SPEED = "af_bella", 1.1   # emergency only, never used unless Eddy asks for --kokoro
 
 LIMITS = {
     "hook": {"kicker": 34, "title": 42},
@@ -112,13 +115,9 @@ def icon(name):
 
 # ---------------------------------------------------------------- voice
 
-def tts(scenes, voice, speed):
+def tts_kokoro(scenes, voice, speed):
     from kokoro_onnx import Kokoro
     k = Kokoro(str(CACHE / "kokoro.onnx"), str(CACHE / "voices.bin"))
-    if "+" in voice or ":" in voice:   # blend recipe, e.g. "af_heart:0.6+af_bella:0.4"
-        parts = [(n, float(w or 1)) for n, _, w in (x.partition(":") for x in voice.split("+"))]
-        tot = sum(w for _, w in parts)
-        voice = sum(k.get_voice_style(n) * (w / tot) for n, w in parts)
     clips = []
     for s in scenes:
         a, sr = k.create(s["say"], voice=voice, speed=speed, lang="en-us")
@@ -126,6 +125,35 @@ def tts(scenes, voice, speed):
         nz = np.where(np.abs(a) > 0.01)[0]
         if len(nz):
             a = a[max(0, nz[0] - 480): nz[-1] + 1440]
+        clips.append(a)
+    return clips
+
+def say_hash(says):
+    import hashlib
+    return hashlib.sha256(json.dumps(says, ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+
+def tts_charon(scenes, slug):
+    """Load the Charon clips that engine/voice_charon.py published and engine/get_voice.sh unpacked."""
+    d = CACHE / "voice" / slug
+    mf = d / "manifest.json"
+    if not mf.exists():
+        raise SystemExit(f"no Charon voice for {slug}: run make_voice in the Composio workbench, then "
+                         f"bash engine/get_voice.sh {slug}")
+    m = json.loads(mf.read_text())
+    says = [s["say"] for s in scenes]
+    if m.get("voice") != VOICE:
+        raise SystemExit(f"voice files are {m.get('voice')}, expected {VOICE}")
+    if m.get("say_hash") != say_hash(says) or len(m.get("clips", [])) != len(scenes):
+        raise SystemExit("the narration changed after the voice was made: run make_voice again with the final say lines, "
+                         f"then bash engine/get_voice.sh {slug}")
+    clips = []
+    for name in m["clips"]:
+        with wave.open(str(d / name), "rb") as w:
+            if w.getframerate() != SR or w.getnchannels() != 1 or w.getsampwidth() != 2:
+                raise SystemExit(f"{name} is not 24 kHz mono 16-bit audio")
+            a = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768.0
+        if len(a) < SR * 0.3:
+            raise SystemExit(f"{name} is too short, remake the voice")
         clips.append(a)
     return clips
 
@@ -730,10 +758,14 @@ def main():
     out = pathlib.Path(args[1]); out.mkdir(parents=True, exist_ok=True)
     validate(spec)
     scenes = spec["scenes"]
-    # The narrator is fixed by Eddy. A "voice" or "speed" in the spec is ignored so old specs can't switch it back.
-    if spec.get("voice", VOICE) != VOICE or float(spec.get("speed", SPEED)) != SPEED:
-        print(f"note: spec voice/speed ignored; narrator is fixed to {VOICE} at {SPEED}", file=sys.stderr)
-    clips = tts(scenes, VOICE, SPEED)
+    # The narrator is fixed by Eddy: Gemini Charon. A "voice" or "speed" in the spec is ignored so old specs can't switch it.
+    if spec.get("voice", VOICE) != VOICE:
+        print(f"note: spec voice ignored; narrator is fixed to {VOICE}", file=sys.stderr)
+    if "--kokoro" in sys.argv:   # emergency only, and only when Eddy asks for it
+        print("WARNING: --kokoro used, narrator is Kokoro Bella, not Charon", file=sys.stderr)
+        clips = tts_kokoro(scenes, KOKORO_VOICE, KOKORO_SPEED)
+    else:
+        clips = tts_charon(scenes, out.name)
     caps, total = build_timeline(scenes, clips)
     if not MIN_S <= total <= MAX_S:
         diff = (MIN_S + 2 - total) if total < MIN_S else (total - MAX_S + 2)

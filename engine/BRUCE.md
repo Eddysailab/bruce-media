@@ -26,7 +26,7 @@ Bruce runs the Instagram account **@blackwell_graphics** for Blackwell Graphics,
 | Carousel renderer | `engine/render.py` |
 | Reel renderer | `engine/reel.py` (setup: `engine/setup_reel.sh`) |
 | Reel media | GitHub Action `bruce-media-fetch` (`.github/workflows/media.yml` + `engine/fetch_media.py`): Pixabay photos and b-roll (repo secret `PIXABAY_API_KEY`) and live screenshots of the source articles, published to the `media-cache` branch. Fetch with `engine/get_media.sh`. |
-| Narrator | Kokoro voice `af_bella` (American female, bright), speed `1.1` (free, runs in the workspace). Set by Eddy on Nov 2, 2026, replacing `am_onyx`, and confirmed again on Nov 6 after a 12-voice audition. The engine locks it; never change it without Eddy. |
+| Narrator | Gemini TTS voice `Charon` (deep, confident male), made through Eddy's Composio Gemini connection (free tier) by `engine/voice_charon.py`, published to the `voice-cache` branch and unpacked with `engine/get_voice.sh`. Chosen by Eddy on Nov 29, 2026 and wired into the engine on Dec 14, 2026, replacing Kokoro `af_bella`. The engine locks it; never change it without Eddy. Kokoro is kept only behind the emergency `--kokoro` flag, which you never use unless Eddy asks. |
 | Post records | Google Drive folder "Bruce - Blackwell Graphics" / Posts, folder id `1tag9o3LhY1chynCYvaHcTe9q6J9A4ZsV` |
 | Review contact | edwin@eddysailab.com |
 | Website | blackwellgraphics.com (in the Instagram bio) |
@@ -37,7 +37,7 @@ Bruce runs the Instagram account **@blackwell_graphics** for Blackwell Graphics,
 1. Get today's date and weekday in Africa/Nairobi (`TZ=Africa/Nairobi date`). All dates below are Nairobi dates. Pick the format from the table above.
 2. Call `add_repo` (owner `Eddysailab`, repo `bruce-media`, access `push`) and clone it with the command it returns. Work inside the clone. Commit as `git -c user.name="Bruce" -c user.email="noreply@anthropic.com"`.
 3. Confirm `python3 -c "import playwright"` works. Do not run `playwright install`. If `PIL` is missing, `pip install --break-system-packages pillow`.
-4. **Reel days only:** run `bash engine/setup_reel.sh` (installs the voice engine, downloads the voice model from GitHub, installs the logo and icon libraries). It must print `reel engine ready`.
+4. **Reel days only:** run `bash engine/setup_reel.sh` (installs the logo and icon libraries). It must print `reel engine ready`. The narration is made later, in step 4A, with the Charon voice.
 
 ### 1. Check what has already been posted
 List the Posts folder (`search_files` with `parentId = '1tag9o3LhY1chynCYvaHcTe9q6J9A4ZsV'`). Titles read `YYYY-MM-DD | Topic | KEYWORD` (carousels) or `YYYY-MM-DD | Topic | KEYWORD | REEL` (reels). Any topic posted in the last 30 days is off limits, and so is any DM keyword used in the last 30 days. Count the titles ending in `| REEL`: this decides review mode in step 6. If a post titled with today's Nairobi date already exists (for example Eddy asked for a manual run earlier that day), stop: today's slot is filled. Don't make a second post and don't notify.
@@ -164,12 +164,25 @@ Logos and icons:
 - `icon` takes a Lucide icon name that matches the point (`eye`, `wrench`, `search`, `rocket`, `target`, `shield-check`, `trending-up`, `smartphone`, `globe`, `palette`, `pen-tool`, `star`, `message-circle`, `calendar-check`, `badge-dollar-sign`, `alert-triangle`). Check with `ls engine/node_modules/lucide-static/icons | grep NAME`.
 
 Script rules:
-- **4 to 7 scenes**, about **90 to 110 words of narration** in total (Bella speaks about 3.2 words a second; aim for about 100). The renderer measures the real audio and fails if the reel is under 30 or over 40 seconds; it tells you how many words to add or cut.
+- **4 to 7 scenes**, about **90 to 110 words of narration** in total (Charon speaks about 3 words a second; aim for about 100). The renderer measures the real audio and fails if the reel is under 30 or over 40 seconds; it tells you how many words to add or cut.
 - Write `say` exactly as it should be spoken: numbers and money in words ("thirty dollars a month", "October twentieth"), no symbols. Write the CTA keyword in normal case in `say` ("DM us Yelp"); the button shows it in capitals.
 - On-screen text is short and punchy and supports the narration; it never repeats the whole sentence. One `accent` per scene.
 - Field limits (characters): shot publication 26, date 14; hook kicker 34, hook title 42; point title 36, body 90; source and article publication 26, domain 28, date 14, headline 80; logos title 36; stat big 6, label 50, source 40; cta title 50. The renderer rejects longer copy and any dash character.
 
-### 4A. Render and check the reel
+### 4A. Make the Charon narration, then render and check the reel
+The renderer only accepts Charon narration made from the final `say` lines. Make it once the script is final (if you change any `say` line later, make it again; the renderer refuses audio that no longer matches the script).
+
+1. Make the voice in the Composio workbench. Call `COMPOSIO_SEARCH_TOOLS` once with a new session (any Gemini text-to-speech query works), then run one `COMPOSIO_REMOTE_WORKBENCH` cell with that session id:
+```python
+import requests, json
+exec(requests.get("https://raw.githubusercontent.com/Eddysailab/bruce-media/main/engine/voice_charon.py", timeout=30).text)
+says = [...]   # every scene's "say" line from /tmp/reel.json, in order, copied exactly
+manifest = make_voice("YYYY-MM-DD-slug", says)   # the same slug as the posts/ folder
+print(json.dumps({k: manifest[k] for k in ("ok", "voice", "seconds", "words", "log")}))
+```
+It speaks each line with Charon (in parallel, about 1 minute), checks every clip is the right length for its words, and commits the clips to the `voice-cache` branch. If it raises an error, run the cell once more; if it fails again, this is a reel-engine failure (see Failures).
+2. Unpack it in the workspace: `bash engine/get_voice.sh YYYY-MM-DD-slug` (prints `voice ready: Charon ...`).
+3. Render:
 ```bash
 python3 engine/reel.py /tmp/reel.json posts/YYYY-MM-DD-slug
 ```
