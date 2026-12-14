@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "slug": "2026-12-14-charon-test7",
+ "voice": "Charon",
+ "models": [
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "say_hash": "8617bd791b51f317",
+ "clips": [
+  "00.wav",
+  "01.wav",
+  "02.wav",
+  "03.wav",
+  "04.wav",
+  "05.wav",
+  "06.wav"
+ ],
+ "durations": [
+  4.955,
+  5.245,
+  6.07,
+  4.635,
+  5.48,
+  5.415,
+  5.355
+ ],
+ "seconds": 37.16,
+ "words": 110,
+ "log": [
+  "scene 1: 4.96s, 13 words, gemini-2.5-flash-preview-tts",
+  "scene 2: 5.25s, 15 words, gemini-2.5-flash-preview-tts",
+  "scene 3: 6.07s, 19 words, gemini-2.5-flash-preview-tts",
+  "scene 4: 4.63s, 14 words, gemini-2.5-flash-preview-tts",
+  "scene 5: 5.48s, 13 words, gemini-2.5-flash-preview-tts",
+  "scene 6: 5.42s, 16 words, gemini-2.5-flash-preview-tts",
+  "scene 7: 5.36s, 20 words, gemini-2.5-flash-preview-tts"
+ ],
+ "made": "2026-12-14T07:33:52Z"
+}
