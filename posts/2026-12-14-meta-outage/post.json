@@ -1,0 +1,85 @@
+{
+ "format": "REEL",
+ "date": "2026-12-14",
+ "topic": "Meta outage took down Instagram, Facebook and WhatsApp",
+ "keyword": "SITE",
+ "narrator": "Gemini Charon",
+ "seconds": 39.8,
+ "spec": {
+  "tag": "Meta outage",
+  "scenes": [
+   {
+    "kind": "hook",
+    "logo": "instagram",
+    "kicker": "Meta outage, Sunday Dec 13",
+    "title": "Instagram went down. So did your shop.",
+    "accent": "So did your shop.",
+    "say": "If Instagram is your only storefront, lots of customers couldn't reach it Sunday night.",
+    "media": "engine/.cache/media/2026-12-14-meta-outage/v2_1.mp4"
+   },
+   {
+    "kind": "sources",
+    "say": "Late Sunday, Instagram, Facebook and WhatsApp went down across the US, along with the WhatsApp tools shops use to message customers.",
+    "items": [
+     {
+      "publication": "Reuters via Yahoo News",
+      "domain": "yahoo.com",
+      "date": "Dec 14, 2026",
+      "headline": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands",
+      "accent": "outage hits thousands"
+     },
+     {
+      "publication": "The Next Web",
+      "domain": "thenextweb.com",
+      "date": "Dec 14, 2026",
+      "headline": "Instagram, WhatsApp, and Facebook disrupted by a global Meta outage",
+      "accent": "global Meta outage"
+     }
+    ]
+   },
+   {
+    "kind": "stat",
+    "big": "32,900",
+    "label": "Instagram problem reports in the US that night",
+    "source": "Reuters, Downdetector, Dec 13",
+    "say": "Downdetector logged over thirty two thousand Instagram problem reports in the US."
+   },
+   {
+    "kind": "point",
+    "icon": "message-circle-off",
+    "title": "The DM that never lands",
+    "accent": "never lands",
+    "say": "Picture a customer's DM to book your last holiday slot. It never lands, so they book elsewhere.",
+    "media": "engine/.cache/media/2026-12-14-meta-outage/v1_2.mp4"
+   },
+   {
+    "kind": "point",
+    "icon": "globe",
+    "title": "Let your website take the order",
+    "accent": "your website",
+    "say": "So this week, make your website take orders or bookings, and pin it in your bio.",
+    "media": "engine/.cache/media/2026-12-14-meta-outage/p3_4.jpg",
+    "layout": "split"
+   },
+   {
+    "kind": "cta",
+    "title": "Keep selling when the apps go down.",
+    "accent": "go down.",
+    "keyword": "SITE",
+    "say": "We build websites for Black-owned businesses that keep selling when apps go down. DM us Site."
+   }
+  ]
+ },
+ "caption": "Instagram outage checklist: 4 things every Black-owned small business needs before Meta's apps go down again.\n\nOn Sunday night, December 13, Instagram, Facebook and WhatsApp went down for thousands of users in the US. Reuters reported that Downdetector logged more than 32,900 Instagram problem reports by 11:36 p.m. ET. Meta's business status page also flagged Ads Manager and the WhatsApp Business API, the tool shops use to message customers. By Monday morning, Reuters reported the apps were recovering.\n\nIf customers can only buy from you through a DM, a night like that means missed sales.\n\nHere's what to have in place:\n1. A website that takes orders or bookings without a DM.\n2. That link pinned at the top of your Instagram bio.\n3. A way to reach regulars off the app, like an email or text list.\n4. Your hours, prices and contact info on your Google Business Profile.\n\nAt Blackwell Graphics we design websites and brand identities for Black-owned businesses, built to keep selling when the apps go quiet. DM us \"SITE\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSend this to a business owner who runs everything through their DMs.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #SupportBlackBusiness #InstagramDown #SmallBusinessTips #WebDesign",
+ "caption_drafts": {
+  "checklist (published)": "Instagram outage checklist: 4 things every Black-owned small business needs before Meta's apps go down again.\n\nOn Sunday night, December 13, Instagram, Facebook and WhatsApp went down for thousands of users in the US. Reuters reported that Downdetector logged more than 32,900 Instagram problem reports by 11:36 p.m. ET. Meta's business status page also flagged Ads Manager and the WhatsApp Business API, the tool shops use to message customers. By Monday morning, Reuters reported the apps were recovering.\n\nIf customers can only buy from you through a DM, a night like that means missed sales.\n\nHere's what to have in place:\n1. A website that takes orders or bookings without a DM.\n2. That link pinned at the top of your Instagram bio.\n3. A way to reach regulars off the app, like an email or text list.\n4. Your hours, prices and contact info on your Google Business Profile.\n\nAt Blackwell Graphics we design websites and brand identities for Black-owned businesses, built to keep selling when the apps go quiet. DM us \"SITE\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSend this to a business owner who runs everything through their DMs.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #SupportBlackBusiness #InstagramDown #SmallBusinessTips #WebDesign",
+  "explainer": "Meta outage on December 13 shows why Black-owned small businesses need a website that sells without Instagram.\n\nLate Sunday, Instagram, Facebook and WhatsApp went down across the US. Reuters reported more than 32,900 Instagram problem reports on Downdetector by 11:36 p.m. ET, and Meta's business status page flagged Ads Manager and the WhatsApp Business API.\n\nWhen your shop lives inside one app, that app's bad night becomes yours. A website you own keeps taking orders and bookings either way.\n\nAt Blackwell Graphics we build websites for Black-owned businesses. DM us \"SITE\" or visit blackwellgraphics.com (link in bio).",
+  "provocation": "If Instagram went down tonight, could a Black-owned small business customer still pay you?\n\nOn Sunday, December 13, thousands of US users couldn't load Instagram, Facebook or WhatsApp. Reuters counted more than 32,900 Instagram problem reports on Downdetector. One shop had a website taking bookings the whole time. Another had a pile of DMs that never arrived.\n\nDM us \"SITE\" and we'll talk through a website that keeps selling. blackwellgraphics.com (link in bio)."
+ },
+ "alt_text": "Motion graphics explainer about the December 13 Meta outage that took down Instagram, Facebook and WhatsApp, showing articles from Reuters via Yahoo News and The Next Web, ending with a DM SITE button.",
+ "sources": [
+  "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html",
+  "https://thenextweb.com/news/meta-outage-down-worldwide",
+  "https://betanews.com/article/meta-confirms-whatsapp-facebook-instagram-outage"
+ ]
+}
