@@ -1,0 +1,248 @@
+{
+ "slug": "2026-12-18-fake-maps-listings",
+ "job": "jobs/2026-12-18-fake-maps-listings.json",
+ "created": "2026-12-18T12:04:23Z",
+ "credit": "Photos and footage from Pixabay (pixabay.com)",
+ "log": [
+  "p1: 5 photo result(s) for 'black woman phone call'",
+  "p2: 1 photo result(s) for 'repairman tools home'",
+  "p3: 5 photo result(s) for 'black business owner laptop'",
+  "v1: 4 video result(s) for 'phone map navigation'",
+  "v2: 4 video result(s) for 'woman phone call home'",
+  "v3: 4 video result(s) for 'craftsman workshop'",
+  "s1: screenshot ok (https://www.billhartzer.com/local-search/google-maps-fake-listings-checkbook-investigation/)",
+  "s2: screenshot ok (https://www.prnewswire.com/news-releases/google-maps-hosts-thousands-of-fake-business-listings-connects-unknowing-consumers-with-lead-generation-services-and-known-scammers-consumers-checkbook-investigation-finds-302968675.html)"
+ ],
+ "files": [
+  {
+   "file": "p1_1.jpg",
+   "type": "photo",
+   "query": "black woman phone call",
+   "tags": "woman, smartphone, phone-call, conversation, sitting, bench, outdoors, urban, street, casual, lifestyle, windblown-hair, brunette, fashion, black-top, white-trouser, public-space, candid, mobile-phone, red-can",
+   "page": "https://pixabay.com/photos/woman-phone-call-talk-girl-casual-9315452/",
+   "user": "Surprising_Media",
+   "w": 4088,
+   "h": 6000
+  },
+  {
+   "file": "p1_2.jpg",
+   "type": "photo",
+   "query": "black woman phone call",
+   "tags": "woman, smartphone, phone call, street, urban, fashion, beret, coat, winter clothing, portrait, outdoors, city, communication, standing, long hair, brunette, beige dress, black coat, wristwatch, handbag",
+   "page": "https://pixabay.com/photos/girl-person-young-talking-phone-6881289/",
+   "user": "Surprising_Media",
+   "w": 2432,
+   "h": 3000
+  },
+  {
+   "file": "p1_3.jpg",
+   "type": "photo",
+   "query": "black woman phone call",
+   "tags": "woman, mobile phone, phone call, portrait, curly hair, concern, emotion, communication, crowd, child, urban, street, candid, documentary, black and white, monochrome, public space, everyday life, close-up, street photography",
+   "page": "https://pixabay.com/photos/woman-phone-to-call-portrait-7695316/",
+   "user": "4379051",
+   "w": 4928,
+   "h": 3264
+  },
+  {
+   "file": "p1_4.jpg",
+   "type": "photo",
+   "query": "black woman phone call",
+   "tags": "woman, smartphone, phone call, urban, street, black-and-white, portrait, blonde, coat, quilted jacket, scarf, winter, fashion, communication, candid, city, glass facade, window, outdoors, monochrome",
+   "page": "https://pixabay.com/photos/woman-smartphone-street-beauty-4874330/",
+   "user": "t_watanabe",
+   "w": 4896,
+   "h": 3264
+  },
+  {
+   "file": "p1_5.jpg",
+   "type": "photo",
+   "query": "black woman phone call",
+   "tags": "call, phone, telephone, contact, communication, gesture, hand, smile, portrait, woman, female, young-adult, face, brunette, long-hair, casual, isolated, white-background, friendly, customer-service",
+   "page": "https://pixabay.com/photos/call-communication-contact-face-15924/",
+   "user": "PublicDomainPictures",
+   "w": 3696,
+   "h": 2464
+  },
+  {
+   "file": "p2_1.jpg",
+   "type": "photo",
+   "query": "repairman tools home",
+   "tags": "collar, carpentry, concept, construction, do-it, yourself, drills, equipment, hand-tools, home-improvement, ideas, mending, metal, repair, spanner, steel, tool-box, tool-kit, tools, work-tool, spanner, spanner, spanner, spanner, spanner",
+   "page": "https://pixabay.com/photos/collar-carpentry-concept-4865364/",
+   "user": "ds_30",
+   "w": 3189,
+   "h": 2284
+  },
+  {
+   "file": "p3_1.jpg",
+   "type": "photo",
+   "query": "black business owner laptop",
+   "tags": "office, desk, workspace, smartphone, laptop, notebook, pen, black, dark, business, technology, mockup, flat-lay, minimal, modern, table, screen, mobile, device, copy-space",
+   "page": "https://pixabay.com/photos/office-desk-smartphone-modern-865091/",
+   "user": "picjumbo_com",
+   "w": 5760,
+   "h": 3840
+  },
+  {
+   "file": "p3_2.jpg",
+   "type": "photo",
+   "query": "black business owner laptop",
+   "tags": "laptop, smartphone, notebook, pen, desk, workspace, office, technology, keyboard, screen, writing, planning, business, minimal, monochrome, black-and-white, table, device, stationery, closeup",
+   "page": "https://pixabay.com/photos/iphone-laptop-macbook-pro-notebook-1852901/",
+   "user": "Pexels",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p3_3.jpg",
+   "type": "photo",
+   "query": "black business owner laptop",
+   "tags": "business, meeting, handshake, office, team, coworker, colleague, professional, negotiation, agreement, partnership, corporate, conference, workplace, suit, laptop, desk, collaboration, greeting, executive",
+   "page": "https://pixabay.com/photos/people-business-meeting-1979261/",
+   "user": "089photoshootings",
+   "w": 5760,
+   "h": 3840
+  },
+  {
+   "file": "p3_4.jpg",
+   "type": "photo",
+   "query": "black business owner laptop",
+   "tags": "laptop, typing, keyboard, workspace, desk, office, business, work, computer, notebook, document, pen, coffee, tea, hands, woman, freelance, study, planning, technology",
+   "page": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "p3_5.jpg",
+   "type": "photo",
+   "query": "black business owner laptop",
+   "tags": "teamwork, collaboration, business, office, meeting, brainstorming, partnership, unity, support, strategy, corporate, desk, workspace, fist-bump, tablet, laptop, smartphone, calculator, document, flat-lay",
+   "page": "https://pixabay.com/photos/teamwork-cooperation-brainstorming-3213924/",
+   "user": "Mohamed_hassan",
+   "w": 2349,
+   "h": 1481
+  },
+  {
+   "file": "v1_1.mp4",
+   "type": "video",
+   "query": "phone map navigation",
+   "tags": "woman, driver, car, driving, steering-wheel, hand, smartphone, navigation, GPS, map, dashboard, car-interior, road, travel, countryside, daylight, motion, traffic, commute, route",
+   "page": "https://pixabay.com/videos/id-123665/",
+   "user": "blackmarketmusic",
+   "seconds": 13
+  },
+  {
+   "file": "v1_2.mp4",
+   "type": "video",
+   "query": "phone map navigation",
+   "tags": "woman, driver, car, steering wheel, driving, hand, smartphone, GPS navigation, map, route, car interior, dashboard, navigation app, road, travel, commute, vehicle, daylight, urban, road trip",
+   "page": "https://pixabay.com/videos/id-123667/",
+   "user": "blackmarketmusic",
+   "seconds": 14
+  },
+  {
+   "file": "v1_3.mp4",
+   "type": "video",
+   "query": "phone map navigation",
+   "tags": "woman, smartphone, education, navigation, lifestyle, mobile, money safe, store, freelance, typing, management, electronic device, business, technology, online, marketing, work, success, fashion",
+   "page": "https://pixabay.com/videos/id-130652/",
+   "user": "SYG_Anime",
+   "seconds": 16
+  },
+  {
+   "file": "v1_4.mp4",
+   "type": "video",
+   "query": "phone map navigation",
+   "tags": "smartphone, touchscreen, finger, hand, tapping, scrolling, mobile phone, device, technology, communication, browsing, reading, display, screen, white, desk, close-up, indoors, app, interface, electronics, navigation, internet, content scrolling",
+   "page": "https://pixabay.com/videos/id-103/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 14
+  },
+  {
+   "file": "v2_1.mp4",
+   "type": "video",
+   "query": "woman phone call home",
+   "tags": "man, home office, laptop, mobile phone, phone call, remote work, working from home, seated, armchair, relaxed, indoor, window, houseplant, coffee mug, casual clothing, beard, technology, communication, workspace, multitasking",
+   "page": "https://pixabay.com/videos/id-86866/",
+   "user": "atiqurrahman0047",
+   "seconds": 10
+  },
+  {
+   "file": "v2_2.mp4",
+   "type": "video",
+   "query": "woman phone call home",
+   "tags": "woman, smartphone, mobile phone, bed, bedroom, lying, browsing, texting, smiling, screen, touchscreen, online, social media, communication, relaxation, leisure, casual, home, pillow, technology",
+   "page": "https://pixabay.com/videos/id-130650/",
+   "user": "SYG_Anime",
+   "seconds": 20
+  },
+  {
+   "file": "v2_3.mp4",
+   "type": "video",
+   "query": "woman phone call home",
+   "tags": "business, businesswoman, smartphone, laptop, phone-call, communication, office, workplace, professional, employee, technology, computer, conversation, productivity, multitasking, corporate, lobby, indoors, collaboration, calling, worker",
+   "page": "https://pixabay.com/videos/id-46283/",
+   "user": "huchideng0769",
+   "seconds": 6
+  },
+  {
+   "file": "v2_4.mp4",
+   "type": "video",
+   "query": "woman phone call home",
+   "tags": "woman, beauty, cosmetics, makeup, lipstick, beauty blogger, vlogger, content creator, tutorial, smartphone, tripod, laptop, desk, home, interior, houseplant, recording, social media, white blouse, seated, gesturing",
+   "page": "https://pixabay.com/videos/id-212632/",
+   "user": "u_65itcnfqmz",
+   "seconds": 8
+  },
+  {
+   "file": "v3_1.mp4",
+   "type": "video",
+   "query": "craftsman workshop",
+   "tags": "woodworking, carpenter, wood, wooden plank, jigsaw, power saw, cutting, sawing, pencil, marking, measuring, close-up, hand, workshop, sawdust, construction, renovation, DIY, ruler, craftsmanship",
+   "page": "https://pixabay.com/videos/id-4973/",
+   "user": "klimkin",
+   "seconds": 17
+  },
+  {
+   "file": "v3_2.mp4",
+   "type": "video",
+   "query": "craftsman workshop",
+   "tags": "glass, glassworker, glassblowing, glassmaking, glass tube, burner, flame, glassworking torch, molten glass, heating, shaping, craftsmanship, artisan, hand, workshop, fire, heat, glowing, precision, flameworking",
+   "page": "https://pixabay.com/videos/id-3612/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 13
+  },
+  {
+   "file": "v3_3.mp4",
+   "type": "video",
+   "query": "craftsman workshop",
+   "tags": "welder, welding, welding-helmet, spark, metal, steel, fabrication, industry, industrial-worker, protective-clothing, glove, workshop, machine, smoke, arc-welding, metalworking, craftsmanship, repair, darkness, blue-light",
+   "page": "https://pixabay.com/videos/id-135851/",
+   "user": "messden",
+   "seconds": 8
+  },
+  {
+   "file": "v3_4.mp4",
+   "type": "video",
+   "query": "craftsman workshop",
+   "tags": "sewing machine, sewing, seamstress, tailor, workshop, garment, fabric, textile, thread, spool, needle, clothing, production, manufacturing, worker, workroom, industrial, craftsmanship, apparel, labor",
+   "page": "https://pixabay.com/videos/id-115790/",
+   "user": "AlexKopeykin",
+   "seconds": 10
+  },
+  {
+   "file": "s1.jpg",
+   "type": "shot",
+   "url": "https://www.billhartzer.com/local-search/google-maps-fake-listings-checkbook-investigation/",
+   "title": "Just a moment..."
+  },
+  {
+   "file": "s2.jpg",
+   "type": "shot",
+   "url": "https://www.prnewswire.com/news-releases/google-maps-hosts-thousands-of-fake-business-listings-connects-unknowing-consumers-with-lead-generation-services-and-known-scammers-consumers-checkbook-investigation-finds-302968675.html",
+   "title": "Google Maps Hosts Thousands of Fake Business Listings, Connects Unknowing Consumers with Lead-Generation Services and Known Scammers, Consumers' Checkbook Investigation Finds"
+  }
+ ]
+}
