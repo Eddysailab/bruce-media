@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "slug": "2026-12-18-fake-maps-listings",
+ "voice": "Charon",
+ "models": [
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "say_hash": "b34e6ce56e2eac3d",
+ "clips": [
+  "00.wav",
+  "01.wav",
+  "02.wav",
+  "03.wav",
+  "04.wav",
+  "05.wav"
+ ],
+ "durations": [
+  4.11,
+  9.385,
+  5.2,
+  8.2,
+  6.48,
+  6.055
+ ],
+ "seconds": 39.43,
+ "words": 98,
+ "log": [
+  "scene 1: 4.11s, 13 words, gemini-2.5-flash-preview-tts",
+  "scene 2: 9.38s, 20 words, gemini-2.5-flash-preview-tts",
+  "scene 3: 5.20s, 11 words, gemini-2.5-flash-preview-tts",
+  "scene 4: 8.20s, 21 words, gemini-2.5-flash-preview-tts",
+  "scene 5: 6.48s, 18 words, gemini-2.5-flash-preview-tts",
+  "scene 6: 6.05s, 15 words, gemini-2.5-flash-preview-tts"
+ ],
+ "made": "2026-12-18T12:05:58Z"
+}
