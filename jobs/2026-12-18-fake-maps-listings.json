@@ -1,0 +1,9 @@
+{"slug": "2026-12-18-fake-maps-listings",
+ "pixabay": [{"id": "p1", "type": "photo", "q": "black woman phone call", "n": 5},
+             {"id": "p2", "type": "photo", "q": "repairman tools home", "n": 5},
+             {"id": "p3", "type": "photo", "q": "black business owner laptop", "n": 5},
+             {"id": "v1", "type": "video", "q": "phone map navigation", "n": 4},
+             {"id": "v2", "type": "video", "q": "woman phone call home", "n": 4},
+             {"id": "v3", "type": "video", "q": "craftsman workshop", "n": 4}],
+ "shots":   [{"id": "s1", "url": "https://www.billhartzer.com/local-search/google-maps-fake-listings-checkbook-investigation/"},
+             {"id": "s2", "url": "https://www.prnewswire.com/news-releases/google-maps-hosts-thousands-of-fake-business-listings-connects-unknowing-consumers-with-lead-generation-services-and-known-scammers-consumers-checkbook-investigation-finds-302968675.html"}]}
