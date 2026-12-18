@@ -1,0 +1,87 @@
+{
+ "format": "REEL",
+ "date": "2026-12-18",
+ "topic": "Fake Google Maps listings (Consumers' Checkbook investigation)",
+ "keyword": "MAPS",
+ "narrator": "Gemini Charon",
+ "seconds": 39.0,
+ "spec": {
+  "tag": "Fake Maps listings",
+  "scenes": [
+   {
+    "kind": "hook",
+    "logo": "googlemaps",
+    "kicker": "New investigation, Dec 16",
+    "title": "Fake listings could be taking your calls",
+    "accent": "your calls",
+    "media": "engine/.cache/media/2026-12-18-fake-maps-listings/v1_4.mp4",
+    "say": "A fake business on Google Maps could be getting calls meant for yours."
+   },
+   {
+    "kind": "sources",
+    "say": "In just a few days, the nonprofit Consumers' Checkbook flagged over twenty five hundred likely fake businesses on Google Maps.",
+    "items": [
+     {
+      "publication": "PR Newswire",
+      "domain": "prnewswire.com",
+      "date": "Dec 16, 2026",
+      "headline": "Google Maps Hosts Thousands of Fake Business Listings",
+      "accent": "Fake Business Listings"
+     },
+     {
+      "publication": "Bill Hartzer",
+      "domain": "billhartzer.com",
+      "date": "Dec 16, 2026",
+      "headline": "Checkbook Found 2,549 Fake Google Maps Listings in Just a Few Days",
+      "accent": "2,549 Fake"
+     }
+    ]
+   },
+   {
+    "kind": "stat",
+    "big": "86%",
+    "label": "of chimney listings near one town looked fake",
+    "source": "Consumers' Checkbook, Dec 2026",
+    "say": "Around Fairfield, Connecticut, eighty six percent of chimney listings looked fake."
+   },
+   {
+    "kind": "point",
+    "icon": "phone-missed",
+    "title": "They call the fake one",
+    "accent": "the fake one",
+    "media": "engine/.cache/media/2026-12-18-fake-maps-listings/v2_1.mp4",
+    "say": "Picture a customer who needs you. He calls a fake listing, his number gets sold, and your phone never rings.",
+    "layout": "split",
+    "theme": "light"
+   },
+   {
+    "kind": "point",
+    "icon": "flag",
+    "title": "Report fakes. Show real work.",
+    "accent": "Show real work.",
+    "media": "engine/.cache/media/2026-12-18-fake-maps-listings/p3_4.jpg",
+    "layout": "split",
+    "say": "So this week, search your service on Maps, report the fakes, and add photos of your real work."
+   },
+   {
+    "kind": "cta",
+    "title": "Show customers you're the real one.",
+    "accent": "the real one.",
+    "keyword": "MAPS",
+    "say": "We design brands and websites that show customers you're the real one. DM us Maps."
+   }
+  ]
+ },
+ "caption": "Fake Google Maps listings could be taking calls from your small business. Here's a 5-step check for Black-owned businesses.\n\nOn December 16, 2026, the nonprofit Consumers' Checkbook said its researchers flagged 2,549 service listings on Google Maps that were likely fake, after just a few days of looking. Within 25 miles of Fairfield, Connecticut, 133 of 155 chimney services, or 86%, appeared to be fake. Callers reach a middleman, and their contact details get offered for sale as a lead.\n\nGoogle says it removed 13 million fake Business Profiles in 2025. Checkbook says plenty are still up.\n\nRun this check on your own service and city:\n1. Search Google Maps the way a customer would and write down any name you can't place.\n2. Click the reviewers. The same people rating similar companies in lots of cities is a red flag.\n3. Look up the address. Checkbook found fakes listed at town halls and an empty parking lot.\n4. Report fakes with \"Suggest an edit\" on Google Maps, and at ReportFraud.ftc.gov.\n5. Add photos of your real work, your team and your logo to your own profile, and link a website that matches.\n\nAt Blackwell Graphics we design branding, logos and websites for Black-owned businesses, so customers can tell you're the real one. DM us \"MAPS\" to talk about yours, or visit blackwellgraphics.com (link in bio).\n\nSend this to an owner who gets customers from Google Maps.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #GoogleBusinessProfile #SmallBusinessMarketing #BrandIdentity",
+ "caption_drafts": {
+  "checklist (published)": "Fake Google Maps listings could be taking calls from your small business. Here's a 5-step check for Black-owned businesses.\n\nOn December 16, 2026, the nonprofit Consumers' Checkbook said its researchers flagged 2,549 service listings on Google Maps that were likely fake, after just a few days of looking. Within 25 miles of Fairfield, Connecticut, 133 of 155 chimney services, or 86%, appeared to be fake. Callers reach a middleman, and their contact details get offered for sale as a lead.\n\nGoogle says it removed 13 million fake Business Profiles in 2025. Checkbook says plenty are still up.\n\nRun this check on your own service and city:\n1. Search Google Maps the way a customer would and write down any name you can't place.\n2. Click the reviewers. The same people rating similar companies in lots of cities is a red flag.\n3. Look up the address. Checkbook found fakes listed at town halls and an empty parking lot.\n4. Report fakes with \"Suggest an edit\" on Google Maps, and at ReportFraud.ftc.gov.\n5. Add photos of your real work, your team and your logo to your own profile, and link a website that matches.\n\nAt Blackwell Graphics we design branding, logos and websites for Black-owned businesses, so customers can tell you're the real one. DM us \"MAPS\" to talk about yours, or visit blackwellgraphics.com (link in bio).\n\nSend this to an owner who gets customers from Google Maps.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #GoogleBusinessProfile #SmallBusinessMarketing #BrandIdentity",
+  "explainer": "Fake Google Maps listings are crowding out real small businesses, and Black-owned service businesses should know how it works.\n\nOn December 16, 2026, the nonprofit Consumers' Checkbook said it flagged 2,549 likely fake service listings in a few days. Near Fairfield, Connecticut, 86% of the chimney services on the map appeared to be fake. A customer calls, gives their details, and those details are offered for sale as a lead. The real company down the street never hears about it.\n\nGoogle says it removed 13 million fake Business Profiles in 2025.\n\nAt Blackwell Graphics we design branding and websites that help customers recognize the real business. DM us \"MAPS\" or visit blackwellgraphics.com (link in bio).\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #GoogleBusinessProfile #SmallBusinessMarketing #BrandIdentity",
+  "provocation": "How would a customer know your small business isn't one of the fake Google Maps listings?\n\nConsumers' Checkbook flagged 2,549 likely fake service listings in a few days. One owner in Alexandria, Virginia reported 154 fake competitors near him, and more than half were still up in early December. If your profile has no photos, no logo and no website, a stranger has very little to go on.\n\nAt Blackwell Graphics we design branding and websites for Black-owned businesses. DM us \"MAPS\" or visit blackwellgraphics.com (link in bio).\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #GoogleBusinessProfile #SmallBusinessMarketing #BrandIdentity"
+ },
+ "alt_text": "Motion graphics explainer about fake Google Maps listings taking calls from small businesses, showing articles from PR Newswire and Bill Hartzer about the Consumers' Checkbook investigation, ending with a DM MAPS button.",
+ "sources": [
+  "https://www.prnewswire.com/news-releases/google-maps-hosts-thousands-of-fake-business-listings-connects-unknowing-consumers-with-lead-generation-services-and-known-scammers-consumers-checkbook-investigation-finds-302968675.html",
+  "https://www.billhartzer.com/local-search/google-maps-fake-listings-checkbook-investigation/",
+  "https://finance.yahoo.com/small-business/articles/google-maps-hosts-thousands-fake-130000474.html"
+ ]
+}
