@@ -1,0 +1,9 @@
+{"slug": "2026-12-21-google-freshness-update",
+ "pixabay": [{"id": "v1", "type": "video", "q": "phone search google", "n": 4},
+             {"id": "v2", "type": "video", "q": "woman typing laptop", "n": 5},
+             {"id": "p1", "type": "photo", "q": "black woman laptop", "n": 6},
+             {"id": "p2", "type": "photo", "q": "salon owner", "n": 5},
+             {"id": "p3", "type": "photo", "q": "black woman smartphone", "n": 5}],
+ "shots":   [{"id": "s1", "url": "https://searchengineland.com/google-preannounces-january-2027-core-update-504540"},
+             {"id": "s2", "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/"},
+             {"id": "s3", "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"}]}
