@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "slug": "2026-12-21-google-freshness-update",
+ "voice": "Charon",
+ "models": [
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "say_hash": "ca3285471a75dac6",
+ "clips": [
+  "00.wav",
+  "01.wav",
+  "02.wav",
+  "03.wav",
+  "04.wav",
+  "05.wav",
+  "06.wav"
+ ],
+ "durations": [
+  6.05,
+  4.15,
+  3.805,
+  5.99,
+  6.69,
+  4.69,
+  5.405
+ ],
+ "seconds": 36.78,
+ "words": 97,
+ "log": [
+  "scene 1: 6.05s, 15 words, gemini-2.5-flash-preview-tts",
+  "scene 2: 4.15s, 12 words, gemini-2.5-flash-preview-tts",
+  "scene 3: 3.81s, 12 words, gemini-2.5-flash-preview-tts",
+  "scene 4: 5.99s, 17 words, gemini-2.5-flash-preview-tts",
+  "scene 5: 6.69s, 19 words, gemini-2.5-flash-preview-tts",
+  "scene 6: 4.69s, 11 words, gemini-2.5-flash-preview-tts",
+  "scene 7: 5.41s, 11 words, gemini-2.5-flash-preview-tts"
+ ],
+ "made": "2026-12-21T12:06:04Z"
+}
