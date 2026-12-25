@@ -1,0 +1,269 @@
+{
+ "slug": "2026-12-25-oreo-logo-leak",
+ "job": "jobs/2026-12-25-oreo-logo-leak.json",
+ "created": "2026-12-25T11:59:26Z",
+ "credit": "Photos and footage from Pixabay (pixabay.com)",
+ "log": [
+  "v1: 5 video result(s) for 'grocery store shelf'",
+  "v2: 5 video result(s) for 'woman shopping supermarket'",
+  "p1: 5 photo result(s) for 'cookies milk'",
+  "p2: 5 photo result(s) for 'black woman shopping'",
+  "p3: 5 photo result(s) for 'designer sketch logo'",
+  "s1: screenshot ok (https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it)",
+  "s2: screenshot ok (https://www.inc.com/michael-tasner/oreo-logo-leaked-redesign-2027/91458259)"
+ ],
+ "files": [
+  {
+   "file": "v1_1.mp4",
+   "type": "video",
+   "query": "grocery store shelf",
+   "tags": "shopping cart, supermarket, aisle, shopping, cart point of view, movement, moving through, shelf, merchandise, grocery, packaged goods, price tag, retail, consumer, detergent, beverage, household product, store, lighting, first-person view, shopping trolley",
+   "page": "https://pixabay.com/videos/id-47601/",
+   "user": "Engin_Akyurt",
+   "seconds": 58
+  },
+  {
+   "file": "v1_2.mp4",
+   "type": "video",
+   "query": "grocery store shelf",
+   "tags": "convenience store, grocery, shopping, aisle, shelf, product, customer, shopper, beverage, snack, refrigerator, checkout, retail, Thailand, Bangkok, interior, walking, handheld camera, packaged food, lighting, store walkthrough",
+   "page": "https://pixabay.com/videos/id-31960/",
+   "user": "Expatsiam",
+   "seconds": 63
+  },
+  {
+   "file": "v1_3.mp4",
+   "type": "video",
+   "query": "grocery store shelf",
+   "tags": "cheese, Gouda, Dutch-cheese, cheese-shop, market, dairy, food, milk, hard-cheese, cheese-wheel, cheese-wedge, display, counter, shelf, grocery-store, delicatessen, Amsterdam, Netherlands, yellow, traditional, retail, shopping",
+   "page": "https://pixabay.com/videos/id-165976/",
+   "user": "Ri_Ya",
+   "seconds": 10
+  },
+  {
+   "file": "v1_4.mp4",
+   "type": "video",
+   "query": "grocery store shelf",
+   "tags": "grocery store, market, shop, supermarket, aisle, shelf, product, food, fresh produce, shopping, shopper, customer, interior, retail, blur, out of focus, bokeh, light, fluorescent light, store interior, grocery shelf",
+   "page": "https://pixabay.com/videos/id-93/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 15
+  },
+  {
+   "file": "v1_5.mp4",
+   "type": "video",
+   "query": "grocery store shelf",
+   "tags": "shopkeeper, man, grocery store, scale, rice, grain, weighing, plastic bag, scooping, retail, counter, shelf, canned food, bottled drink, neighborhood shop, Dominican Republic, Santo Domingo, food market, small business, packaging",
+   "page": "https://pixabay.com/videos/id-208777/",
+   "user": "modoflai",
+   "seconds": 13
+  },
+  {
+   "file": "v2_1.mp4",
+   "type": "video",
+   "query": "woman shopping supermarket",
+   "tags": "supermarket, grocery store, checkout, cashier, shopper, shopping cart, tobacco, cigarette, retail, shopping, store, counter, payment, queue, motion blur, crowd, commerce, indoor, Cyrillic, sign, woman, man, fluorescent lighting",
+   "page": "https://pixabay.com/videos/id-21117/",
+   "user": "RafterJr72",
+   "seconds": 6
+  },
+  {
+   "file": "v2_2.mp4",
+   "type": "video",
+   "query": "woman shopping supermarket",
+   "tags": "person, crowd, pedestrian, shopping, street, urban, city, walking, storefront, sidewalk, crosswalk, public space, woman, man, handbag, backpack, shallow-focus, bokeh, blur, daytime",
+   "page": "https://pixabay.com/videos/id-3626/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 14
+  },
+  {
+   "file": "v2_3.mp4",
+   "type": "video",
+   "query": "woman shopping supermarket",
+   "tags": "supermarket, shopping-cart, market, crowd, retail, buyer, checkout, consumer, shelves, store, purchase, customer, busy, timelapse, commerce, aisle, merchandise, buying, transaction, mall",
+   "page": "https://pixabay.com/videos/id-1735/",
+   "user": "Buvrix27",
+   "seconds": 18
+  },
+  {
+   "file": "v2_4.mp4",
+   "type": "video",
+   "query": "woman shopping supermarket",
+   "tags": "shopping cart, supermarket, aisle, shopping, cart point of view, movement, moving through, shelf, merchandise, grocery, packaged goods, price tag, retail, consumer, detergent, beverage, household product, store, lighting, first-person view, shopping trolley",
+   "page": "https://pixabay.com/videos/id-47601/",
+   "user": "Engin_Akyurt",
+   "seconds": 58
+  },
+  {
+   "file": "v2_5.mp4",
+   "type": "video",
+   "query": "woman shopping supermarket",
+   "tags": "indoor, market, vegetable, groceries, food, organic, lifestyle, store, retail, supermarket, shop, healthy, consumerism, customer, shopping, purchasing, natural, fresh, aisle, produce",
+   "page": "https://pixabay.com/videos/id-4730/",
+   "user": "Coverr-Free-Footage",
+   "seconds": 14
+  },
+  {
+   "file": "p1_1.jpg",
+   "type": "photo",
+   "query": "cookies milk",
+   "tags": "cookies, milk, chocolate cookies, chocolate, drinking, vintage, retro, food",
+   "page": "https://pixabay.com/photos/cookies-milk-chocolate-cookies-8394894/",
+   "user": "Ylanite",
+   "w": 3761,
+   "h": 5642
+  },
+  {
+   "file": "p1_2.jpg",
+   "type": "photo",
+   "query": "cookies milk",
+   "tags": "cookies, milk, nutrition, dessert, delicious, breakfast, home, cookies, milk, milk, milk, milk, milk, breakfast",
+   "page": "https://pixabay.com/photos/cookies-milk-nutrition-dessert-4865310/",
+   "user": "Daria-Yakovleva",
+   "w": 3650,
+   "h": 4562
+  },
+  {
+   "file": "p1_3.jpg",
+   "type": "photo",
+   "query": "cookies milk",
+   "tags": "milk, pink, strawberry milk, drink, food, delicious, dessert, cookies, healthy, nutrition, sweets, snack, treat, strawberry milk, strawberry milk, strawberry milk, strawberry milk, strawberry milk, cookies",
+   "page": "https://pixabay.com/photos/milk-pink-strawberry-milk-drink-4073490/",
+   "user": "JillWellington",
+   "w": 3840,
+   "h": 5760
+  },
+  {
+   "file": "p1_4.jpg",
+   "type": "photo",
+   "query": "cookies milk",
+   "tags": "biscuits, milk, cookies, still life, snack, sweet, homemade, drink, milk, milk, milk, milk, still life, still life, still life, still life, still life",
+   "page": "https://pixabay.com/photos/biscuits-milk-cookies-still-life-8579047/",
+   "user": "EmBBM",
+   "w": 4608,
+   "h": 3072
+  },
+  {
+   "file": "p1_5.jpg",
+   "type": "photo",
+   "query": "cookies milk",
+   "tags": "christmas, cookie, windows wallpaper, close up, festive, decoration, mac wallpaper, cookies, december, 4k wallpaper, 4k wallpaper 1920x1080, a cookie, full hd wallpaper, free background, desktop backgrounds, laptop wallpaper, food, wallpaper hd, cool backgrounds, celebration, winter, seasonal, beautiful wallpaper, tasty, background, free wallpaper, hd wallpaper, wallpaper 4k, christmas eve, baking, milk, drinking",
+   "page": "https://pixabay.com/photos/christmas-cookie-close-up-festive-4572684/",
+   "user": "Ylanite",
+   "w": 5946,
+   "h": 3964
+  },
+  {
+   "file": "p2_1.jpg",
+   "type": "photo",
+   "query": "black woman shopping",
+   "tags": "woman, female, portrait, fashion, shopping, mall, store, interior, balcony, railing, blonde, long-hair, black-shirt, sleeveless, casual, stylish, modern, urban, young-adult, glamour",
+   "page": "https://pixabay.com/photos/hum-shopping-fashion-young-woman-1571460/",
+   "user": "xusenru",
+   "w": 5500,
+   "h": 3094
+  },
+  {
+   "file": "p2_2.jpg",
+   "type": "photo",
+   "query": "black woman shopping",
+   "tags": "black-friday, sale, discount, promotion, offer, shopping, retail, banner, poster, advertising, marketing, price, red, white-background, woman, smile, fashion, flying, square, coupon",
+   "page": "https://pixabay.com/photos/black-friday-discounts-discount-2946943/",
+   "user": "Basimmiller",
+   "w": 10055,
+   "h": 14851
+  },
+  {
+   "file": "p2_3.jpg",
+   "type": "photo",
+   "query": "black woman shopping",
+   "tags": "lingerie, bra, underwear, lace, shopping, boutique, retail, fashion, garment, apparel, hanger, rack, display, woman, hand, monochrome, black, white, indoor, clothing",
+   "page": "https://pixabay.com/photos/purchasing-laundry-woman-bra-1673734/",
+   "user": "fsHH",
+   "w": 4608,
+   "h": 3456
+  },
+  {
+   "file": "p2_4.jpg",
+   "type": "photo",
+   "query": "black woman shopping",
+   "tags": "woman, electric scooter, scooter, urban, street, black dress, pedestrian, city, sidewalk, traffic light, commute, transportation, mobility, fashion, shopping district, building, daytime, travel, roadway, candid",
+   "page": "https://pixabay.com/photos/people-woman-dress-black-purse-7346168/",
+   "user": "Surprising_Media",
+   "w": 3600,
+   "h": 2400
+  },
+  {
+   "file": "p2_5.jpg",
+   "type": "photo",
+   "query": "black woman shopping",
+   "tags": "online-shopping, ecommerce, laptop, computer, credit-card, payment, purchase, transaction, internet, consumer, checkout, retail, technology, woman, sitting, home, red, black, banking, shopping",
+   "page": "https://pixabay.com/photos/online-shopping-ecommerce-buy-2300665/",
+   "user": "Tumisu",
+   "w": 2699,
+   "h": 1831
+  },
+  {
+   "file": "p3_1.jpg",
+   "type": "photo",
+   "query": "designer sketch logo",
+   "tags": "logo, branding, graphic design, designer, sketch, hand, pencil, laptop, color palette, color swatch, typography, visual identity, creative, workspace, paper, symbol, marketing, stationery, design process, houseplant",
+   "page": "https://pixabay.com/photos/graphic-design-workspace-laptop-10235458/",
+   "user": "Simonrtr120",
+   "w": 4000,
+   "h": 3000
+  },
+  {
+   "file": "p3_2.jpg",
+   "type": "photo",
+   "query": "designer sketch logo",
+   "tags": "brainstorming, whiteboard, workspace, office, designer, planning, creative, strategy, project, idea, startup, design, wall, note, sketch, mockup, ux, wireframe, indoor, man",
+   "page": "https://pixabay.com/photos/startup-whiteboard-room-indoors-3267505/",
+   "user": "StartupStockPhotos",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p3_3.jpg",
+   "type": "photo",
+   "query": "designer sketch logo",
+   "tags": "ux, ui, wireframe, prototype, smartphone, app, interface, webdesign, workspace, desk, sketch, planning, development, creative, designer, marker, mouse, monitor, mobile, mockup",
+   "page": "https://pixabay.com/photos/ux-prototyping-design-webdesign-788002/",
+   "user": "Firmbee",
+   "w": 4193,
+   "h": 2785
+  },
+  {
+   "file": "p3_4.jpg",
+   "type": "photo",
+   "query": "designer sketch logo",
+   "tags": "workspace, desk, computer, monitor, keyboard, mouse, smartphone, notebook, sketch, planning, writing, designer, office, creative, work, technology, wooden, interior, hand, stationery",
+   "page": "https://pixabay.com/photos/create-craft-peaceful-work-865017/",
+   "user": "picjumbo_com",
+   "w": 4000,
+   "h": 2667
+  },
+  {
+   "file": "p3_5.jpg",
+   "type": "photo",
+   "query": "designer sketch logo",
+   "tags": "wedding, bridal, dress, gown, sketch, fashion, design, designer, atelier, sewing, tailoring, pattern, tulle, lace, pincushion, pin, pencil, paper, white, elegance",
+   "page": "https://pixabay.com/photos/wedding-dress-sketch-drawing-2607077/",
+   "user": "StockSnap",
+   "w": 5239,
+   "h": 3493
+  },
+  {
+   "file": "s1.jpg",
+   "type": "shot",
+   "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+   "title": "Everyone's hating on the new OREO logo \u2013 but I kind of love it | Creative Bloq"
+  },
+  {
+   "file": "s2.jpg",
+   "type": "shot",
+   "url": "https://www.inc.com/michael-tasner/oreo-logo-leaked-redesign-2027/91458259",
+   "title": "inc.com"
+  }
+ ]
+}
