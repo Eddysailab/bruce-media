@@ -5,7 +5,7 @@
  "models": [
   "gemini-2.5-flash-preview-tts"
  ],
- "say_hash": "ae047bb9e1528dc9",
+ "say_hash": "6d1a86caf89ad4a7",
  "clips": [
   "00.wav",
   "01.wav",
@@ -15,22 +15,22 @@
   "05.wav"
  ],
  "durations": [
-  5.965,
-  5.875,
-  4.935,
-  7.685,
-  8.145,
-  5.72
+  5.775,
+  5.455,
+  4.965,
+  7.08,
+  7.125,
+  5.065
  ],
- "seconds": 38.32,
- "words": 106,
+ "seconds": 35.47,
+ "words": 98,
  "log": [
-  "scene 1: 5.96s, 20 words, gemini-2.5-flash-preview-tts",
-  "scene 2: 5.88s, 15 words, gemini-2.5-flash-preview-tts",
-  "scene 3: 4.93s, 13 words, gemini-2.5-flash-preview-tts",
-  "scene 4: 7.68s, 21 words, gemini-2.5-flash-preview-tts",
-  "scene 5: 8.14s, 24 words, gemini-2.5-flash-preview-tts",
-  "scene 6: 5.72s, 13 words, gemini-2.5-flash-preview-tts"
+  "scene 1: 5.78s, 17 words, gemini-2.5-flash-preview-tts",
+  "scene 2: 5.46s, 15 words, gemini-2.5-flash-preview-tts",
+  "scene 3: 4.96s, 13 words, gemini-2.5-flash-preview-tts",
+  "scene 4: 7.08s, 20 words, gemini-2.5-flash-preview-tts",
+  "scene 5: 7.12s, 20 words, gemini-2.5-flash-preview-tts",
+  "scene 6: 5.07s, 13 words, gemini-2.5-flash-preview-tts"
  ],
- "made": "2026-12-28T12:01:27Z"
+ "made": "2026-12-28T12:02:22Z"
 }
