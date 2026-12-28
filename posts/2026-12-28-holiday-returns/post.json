@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-28",
+ "format": "REEL",
+ "topic": "Holiday Returns Rush",
+ "keyword": "RETURNS",
+ "narrator": "Charon",
+ "spec": {
+  "tag": "Holiday returns",
+  "scenes": [
+   {
+    "kind": "hook",
+    "media": "engine/.cache/media/2026-12-28-holiday-returns/v1_2.mp4",
+    "kicker": "Holiday returns, Dec 28",
+    "title": "Your holiday sales are coming back",
+    "accent": "coming back",
+    "say": "Holiday sales are coming back as returns this week. How you handle them decides who comes back."
+   },
+   {
+    "kind": "sources",
+    "say": "Fortune reported today that retailers expect nearly one in five holiday sales to come back.",
+    "items": [
+     {
+      "publication": "Fortune",
+      "domain": "fortune.com",
+      "date": "Dec 28, 2026",
+      "headline": "You are the reason that you're going to have a harder time returning",
+      "accent": "harder time"
+     },
+     {
+      "publication": "Chain Store Age",
+      "domain": "chainstoreage.com",
+      "date": "Dec 17, 2026",
+      "headline": "NRF: Retailers bracing for an increase in holiday returns",
+      "accent": "increase in holiday returns"
+     }
+    ]
+   },
+   {
+    "kind": "shot",
+    "media": "engine/.cache/media/2026-12-28-holiday-returns/s1.jpg",
+    "publication": "Fortune",
+    "date": "Dec 28, 2026",
+    "say": "Big chains like Amazon and Home Depot are already tightening their return rules."
+   },
+   {
+    "kind": "stat",
+    "big": "3 in 4",
+    "label": "less likely to buy again after a bad return",
+    "source": "Happy Returns via Fortune",
+    "say": "Happy Returns, a returns company, found three in four shoppers are less likely to buy again after a bad return."
+   },
+   {
+    "kind": "point",
+    "media": "engine/.cache/media/2026-12-28-holiday-returns/p2_5.jpg",
+    "layout": "split",
+    "icon": "file-text",
+    "title": "Post a plain returns page",
+    "accent": "returns page",
+    "body": "How many days. How to send it back. Who pays shipping.",
+    "say": "So this week, post a plain returns page: how many days, how to send it back, and who pays shipping."
+   },
+   {
+    "kind": "cta",
+    "media": "engine/.cache/media/2026-12-28-holiday-returns/p3_4.jpg",
+    "title": "Make your returns page easy to find.",
+    "accent": "easy to find.",
+    "keyword": "RETURNS",
+    "say": "We build websites that make that page easy to find. DM us Returns."
+   }
+  ]
+ },
+ "caption": "Holiday returns checklist for Black-owned businesses: 4 things your returns page needs this week, before gifts start coming back.\n\nFortune reported on December 28, 2026 that US retailers expect about 19 percent of holiday sales to be returned, based on a survey by Happy Returns. The National Retail Federation and ReturnPro put their estimate at 18.6 percent, up from 16.8 percent last year. Big chains are tightening up too: Home Depot cut the return window on holiday decor to 30 days, and Amazon says its highest-return customers may be charged for return shipping.\n\nThe part that matters most for a small shop: three in four shoppers told Happy Returns a bad return makes them less likely to buy from that store again.\n\nPut these on your returns page this week:\n1. How many days customers have to return or exchange.\n2. How to send it back or bring it in, step by step.\n3. Who pays return shipping, in plain words.\n4. A link to that page in your site's footer and at checkout.\n\nAt Blackwell Graphics we design websites for Black-owned businesses, built so customers find answers like this in seconds. DM us \"RETURNS\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSend this to a business owner bracing for returns this week.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #HolidayReturns #SmallBusinessTips #WebDesign",
+ "caption_drafts": {
+  "checklist (published)": "Holiday returns checklist for Black-owned businesses: 4 things your returns page needs this week, before gifts start coming back.\n\nFortune reported on December 28, 2026 that US retailers expect about 19 percent of holiday sales to be returned, based on a survey by Happy Returns. The National Retail Federation and ReturnPro put their estimate at 18.6 percent, up from 16.8 percent last year. Big chains are tightening up too: Home Depot cut the return window on holiday decor to 30 days, and Amazon says its highest-return customers may be charged for return shipping.\n\nThe part that matters most for a small shop: three in four shoppers told Happy Returns a bad return makes them less likely to buy from that store again.\n\nPut these on your returns page this week:\n1. How many days customers have to return or exchange.\n2. How to send it back or bring it in, step by step.\n3. Who pays return shipping, in plain words.\n4. A link to that page in your site's footer and at checkout.\n\nAt Blackwell Graphics we design websites for Black-owned businesses, built so customers find answers like this in seconds. DM us \"RETURNS\" to talk it through, or visit blackwellgraphics.com (link in bio).\n\nSend this to a business owner bracing for returns this week.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #HolidayReturns #SmallBusinessTips #WebDesign",
+  "explainer": "Holiday returns are hitting small businesses this week, and Black-owned shops feel every one of them.\n\nFortune reported on December 28, 2026 that US retailers expect about 19 percent of holiday sales to come back, based on a Happy Returns survey. The National Retail Federation and ReturnPro estimate 18.6 percent, up from 16.8 percent last year. Home Depot and Amazon have already tightened their return rules.\n\nHappy Returns also found three in four shoppers are less likely to buy again after a bad return. For a small shop, that means the return process is part of keeping the customer.\n\nAt Blackwell Graphics we design websites for Black-owned businesses, including the pages customers look for when something goes wrong. DM us \"RETURNS\" or visit blackwellgraphics.com (link in bio).\n\nSave this for the week after Christmas.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #HolidayReturns #SmallBusinessTips #WebDesign",
+  "provocation": "If a customer wanted to return a gift to your small business today, could they find your return rules in ten seconds?\n\nFortune reported on December 28, 2026 that US retailers expect about 19 percent of holiday sales to be returned. Big chains like Home Depot and Amazon are tightening their rules. Most Black-owned shops don't have a returns team, and many don't have a returns page at all.\n\nThat gap costs more than the sale. Happy Returns found three in four shoppers are less likely to buy again after a bad return.\n\nAt Blackwell Graphics we design websites for Black-owned businesses so answers like this are easy to find. DM us \"RETURNS\" or visit blackwellgraphics.com (link in bio).\n\nSend this to an owner who's bracing for returns.\n\nFootage: Pixabay\n\n#BlackOwnedBusiness #BlackEntrepreneurs #HolidayReturns #SmallBusinessTips #WebDesign"
+ },
+ "alt_text": "Motion graphics explainer about holiday returns for small businesses, showing articles from Fortune and Chain Store Age, a three in four shoppers stat, and ending with a DM RETURNS button.",
+ "sources": [
+  {
+   "publication": "Fortune",
+   "date": "2026-12-28",
+   "headline": "You are the reason that you're going to have a harder time returning your Christmas gift this year",
+   "url": "https://fortune.com/2026/12/28/holiday-returns-fraud-abuse-100-billion-retailers-shoppers/"
+  },
+  {
+   "publication": "Chain Store Age",
+   "date": "2026-12-17",
+   "headline": "NRF: Retailers bracing for an increase in holiday returns",
+   "url": "https://chainstoreage.com/nrf-retailers-bracing-increase-holiday-returns"
+  },
+  {
+   "publication": "DC Velocity",
+   "date": "2026-12-17",
+   "headline": "NRF: holiday return rate to rise from 16.8% to 18.6%",
+   "url": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6"
+  },
+  {
+   "publication": "Supply Chain 24/7",
+   "date": "2026-11-25",
+   "headline": "Retailers Expect 19% of 2026 Holiday Sales to Come Back as Returns",
+   "url": "https://www.supplychain247.com/article/holiday-returns-fraud-happy-returns-2026"
+  }
+ ]
+}
