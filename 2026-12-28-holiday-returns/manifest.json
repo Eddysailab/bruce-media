@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "slug": "2026-12-28-holiday-returns",
+ "voice": "Charon",
+ "models": [
+  "gemini-2.5-flash-preview-tts"
+ ],
+ "say_hash": "ae047bb9e1528dc9",
+ "clips": [
+  "00.wav",
+  "01.wav",
+  "02.wav",
+  "03.wav",
+  "04.wav",
+  "05.wav"
+ ],
+ "durations": [
+  5.965,
+  5.875,
+  4.935,
+  7.685,
+  8.145,
+  5.72
+ ],
+ "seconds": 38.32,
+ "words": 106,
+ "log": [
+  "scene 1: 5.96s, 20 words, gemini-2.5-flash-preview-tts",
+  "scene 2: 5.88s, 15 words, gemini-2.5-flash-preview-tts",
+  "scene 3: 4.93s, 13 words, gemini-2.5-flash-preview-tts",
+  "scene 4: 7.68s, 21 words, gemini-2.5-flash-preview-tts",
+  "scene 5: 8.14s, 24 words, gemini-2.5-flash-preview-tts",
+  "scene 6: 5.72s, 13 words, gemini-2.5-flash-preview-tts"
+ ],
+ "made": "2026-12-28T12:01:27Z"
+}
