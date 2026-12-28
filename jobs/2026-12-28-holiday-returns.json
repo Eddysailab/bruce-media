@@ -1,0 +1,8 @@
+{"slug": "2026-12-28-holiday-returns",
+ "pixabay": [{"id": "p1", "type": "photo", "q": "gift return store", "n": 5},
+             {"id": "p2", "type": "photo", "q": "woman shopping laptop", "n": 5},
+             {"id": "v1", "type": "video", "q": "shopping bags store", "n": 4},
+             {"id": "v2", "type": "video", "q": "packing box parcel", "n": 4},
+             {"id": "p3", "type": "photo", "q": "boutique owner", "n": 5}],
+ "shots":   [{"id": "s1", "url": "https://fortune.com/2026/12/28/holiday-returns-fraud-abuse-100-billion-retailers-shoppers/"},
+             {"id": "s2", "url": "https://chainstoreage.com/nrf-retailers-bracing-increase-holiday-returns"}]}
