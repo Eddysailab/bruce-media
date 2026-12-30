@@ -1,0 +1,346 @@
+{
+ "slug": "2026-12-30-resolution-search",
+ "job": "jobs/2026-12-30-resolution-search.json",
+ "created": "2026-12-30T12:04:54Z",
+ "credit": "Photos and footage from Pixabay (pixabay.com)",
+ "log": [
+  "p1: 6 photo result(s) for 'black woman fitness class'",
+  "p2: 6 photo result(s) for 'woman phone search'",
+  "p3: 6 photo result(s) for 'personal trainer gym'",
+  "p4: 5 photo result(s) for 'yoga class studio'",
+  "p5: 5 photo result(s) for 'meal prep kitchen'",
+  "p6: 5 photo result(s) for 'african american man laptop'"
+ ],
+ "files": [
+  {
+   "file": "p1_1.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "aerial-silk, acrobat, performer, woman, female, gymnast, circus, suspension, grace, elegance, flexibility, strength, leotard, fabric, hammock, studio, isolated, black-background, pose, fitness",
+   "page": "https://pixabay.com/photos/girl-woman-dancer-artist-circus-1219339/",
+   "user": "whitedaemon",
+   "w": 4896,
+   "h": 3264
+  },
+  {
+   "file": "p1_2.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "fitness, workout, exercise, crunch, side-crunch, abdominal, core, training, sport, woman, athlete, activewear, gym, mat, floor, strength, endurance, toned, black, top-view",
+   "page": "https://pixabay.com/photos/sports-fitness-fit-training-2245029/",
+   "user": "5132824",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p1_3.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "yoga, meditation, woman, female, lotus-pose, cross-legged, mindfulness, wellness, calm, relaxation, tranquil, zen, breathing, fitness, exercise, balance, studio, portrait, black-clothing, serene",
+   "page": "https://pixabay.com/photos/yoga-pose-female-woman-meditation-1284657/",
+   "user": "Pexels",
+   "w": 2000,
+   "h": 3000
+  },
+  {
+   "file": "p1_4.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "yoga, stretching, fitness, exercise, wellness, workout, woman, female, studio, class, mat, pose, asana, flexibility, balance, training, indoor, floor, activewear, relaxation",
+   "page": "https://pixabay.com/photos/woman-stretching-yoga-exercise-2568410/",
+   "user": "StockSnap",
+   "w": 5381,
+   "h": 3587
+  },
+  {
+   "file": "p1_5.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "woman, female, yoga, meditation, wellness, relaxation, calm, mindfulness, fitness, exercise, stretch, pose, seated, cross-legged, lotus, balance, serenity, indoor, portrait, black-and-white",
+   "page": "https://pixabay.com/photos/person-woman-relaxation-relaxing-1281607/",
+   "user": "Pexels",
+   "w": 2511,
+   "h": 3000
+  },
+  {
+   "file": "p1_6.jpg",
+   "type": "photo",
+   "query": "black woman fitness class",
+   "tags": "fitness, gym, exercise, workout, aerobics, group, class, instructor, training, cardio, studio, movement, active, healthy, wellness, motivation, woman, man, indoor, sport",
+   "page": "https://pixabay.com/photos/fitness-room-fitness-sport-1180062/",
+   "user": "janeb13",
+   "w": 3000,
+   "h": 1989
+  },
+  {
+   "file": "p2_1.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "laptop, computer, notebook, workspace, desk, table, smartphone, screen, keyboard, browser, search, internet, technology, freelance, office, outdoor, wooden, portable, device, web",
+   "page": "https://pixabay.com/photos/macbook-laptop-google-display-459196/",
+   "user": "377053",
+   "w": 3888,
+   "h": 2406
+  },
+  {
+   "file": "p2_2.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "aging, baby, comparison, concept, device, difference, face, female, generation, grandmother, hand, illusion, memory, old-age, phone, portrait, reflection, screen, smartphone, woman",
+   "page": "https://pixabay.com/photos/face-woman-old-infant-young-child-1987212/",
+   "user": "geralt",
+   "w": 5357,
+   "h": 2286
+  },
+  {
+   "file": "p2_3.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "tablet, touchscreen, search, web, browser, keyboard, screen, device, technology, internet, hand, woman, typing, holding, mockup, cafe, coffeehouse, indoors, bokeh, google",
+   "page": "https://pixabay.com/photos/bar-ipad-mockup-business-computer-621033/",
+   "user": "Firmbee",
+   "w": 4288,
+   "h": 2848
+  },
+  {
+   "file": "p2_4.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "woman, shopping, shopper, shopping-bag, smartphone, phone, fashion, stylish, outfit, casual, jeans, denim, tshirt, smile, happy, retail, consumer, sale, brick-wall, lifestyle",
+   "page": "https://pixabay.com/photos/girl-shopping-bags-standing-talking-2581913/",
+   "user": "StockSnap",
+   "w": 4624,
+   "h": 2745
+  },
+  {
+   "file": "p2_5.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "internet search engine, tablet, samsung, galaxy, office, work desk, modern, technology, business, marketing, digital, computer, mobile technologies, work, promotion, electronics, google, web browser, phone, smartphone, google, google, google, google, google",
+   "page": "https://pixabay.com/photos/internet-search-engine-tablet-1433323/",
+   "user": "AS_Photography",
+   "w": 6016,
+   "h": 4016
+  },
+  {
+   "file": "p2_6.jpg",
+   "type": "photo",
+   "query": "woman phone search",
+   "tags": "hand, smartphone, touchscreen, mobile, technology, network, communication, data, cloud, business, digital, interface, connection, application, website, search, account, resource, monitoring, screen",
+   "page": "https://pixabay.com/photos/hand-business-technology-data-3044387/",
+   "user": "4832970",
+   "w": 1920,
+   "h": 900
+  },
+  {
+   "file": "p3_1.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "suspension-training, gym, fitness, workout, exercise, trainer, woman, strength, resistance, strap, bodyweight, pushup, athlete, personal-training, sport, muscle, indoor, functional-training, balance, motivation",
+   "page": "https://pixabay.com/photos/sports-fitness-training-athletic-2262083/",
+   "user": "5132824",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p3_2.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "fitness, gym, dumbbell, trainer, exercise, workout, strength, training, woman, female, bench-press, weightlifting, personal-trainer, health, wellness, sport, indoor, smile, support, balance-ball",
+   "page": "https://pixabay.com/photos/woman-gym-person-1730325/",
+   "user": "tanjashaw",
+   "w": 4928,
+   "h": 3280
+  },
+  {
+   "file": "p3_3.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "fitness, training, gym, workout, plank, coach, trainer, exercise, strength, core, personal-training, athlete, male, muscular, dumbbell, support, motivation, indoor, monochrome, black-and-white",
+   "page": "https://pixabay.com/photos/fitness-training-gym-gray-fitness-1291997/",
+   "user": "Darrenconstant",
+   "w": 2600,
+   "h": 2391
+  },
+  {
+   "file": "p3_4.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "personal trainer, trainer, fitness, gym, workout, exercise, coaching, instructor, sportswear, uniform, back-view, woman, female, health, wellness, training, motivation, indoor, club, personal",
+   "page": "https://pixabay.com/photos/personal-trainers-london-1277392/",
+   "user": "LandysChemist",
+   "w": 4442,
+   "h": 2797
+  },
+  {
+   "file": "p3_5.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "fitness, training, workout, exercise, plank, partner, coach, personal-trainer, woman, man, strength, core, balance, motivation, gym, activewear, teamwork, support, healthy, studio",
+   "page": "https://pixabay.com/photos/kettlebell-fitness-crossfit-fit-3293473/",
+   "user": "karabulakastan",
+   "w": 3543,
+   "h": 2358
+  },
+  {
+   "file": "p3_6.jpg",
+   "type": "photo",
+   "query": "personal trainer gym",
+   "tags": "woman, trainer, gym, fitness, exercise, workout, training, dumbbell, weightlifting, strength, personal-trainer, coaching, active, sportswear, senior, mature, healthy, toned, studio, white-background",
+   "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/",
+   "user": "Erak007",
+   "w": 8256,
+   "h": 5504
+  },
+  {
+   "file": "p4_1.jpg",
+   "type": "photo",
+   "query": "yoga class studio",
+   "tags": "yoga, stretching, fitness, exercise, wellness, workout, woman, female, studio, class, mat, pose, asana, flexibility, balance, training, indoor, floor, activewear, relaxation",
+   "page": "https://pixabay.com/photos/woman-stretching-yoga-exercise-2568410/",
+   "user": "StockSnap",
+   "w": 5381,
+   "h": 3587
+  },
+  {
+   "file": "p4_2.jpg",
+   "type": "photo",
+   "query": "yoga class studio",
+   "tags": "yoga, class, fitness, exercise, workout, stretching, backbend, pose, wellness, flexibility, balance, studio, indoor, woman, female, health, mindfulness, training, pilates, group",
+   "page": "https://pixabay.com/photos/yoga-yoga-class-fitness-exercise-1994667/",
+   "user": "shushipu",
+   "w": 4496,
+   "h": 3000
+  },
+  {
+   "file": "p4_3.jpg",
+   "type": "photo",
+   "query": "yoga class studio",
+   "tags": "pilates, fitness, exercise, workout, group, class, studio, reformer, balance, stretch, training, wellness, health, woman, indoor, mirror, activewear, barefoot, gym, yoga",
+   "page": "https://pixabay.com/photos/fitness-healthy-happy-sports-1948813/",
+   "user": "UptownFitness",
+   "w": 4256,
+   "h": 2832
+  },
+  {
+   "file": "p4_4.jpg",
+   "type": "photo",
+   "query": "yoga class studio",
+   "tags": "yoga, stretch, balance, exercise, fitness, wellness, woman, studio, class, pose, flexibility, training, workout, active, mindfulness, concentration, white, indoor, health, pilates",
+   "page": "https://pixabay.com/photos/woman-stretch-yoga-pose-yoga-pose-1840275/",
+   "user": "Pexels",
+   "w": 3251,
+   "h": 3251
+  },
+  {
+   "file": "p4_5.jpg",
+   "type": "photo",
+   "query": "yoga class studio",
+   "tags": "yoga, meditation, studio, class, group, instructor, mat, floor, indoor, wellness, relaxation, mindfulness, calm, exercise, fitness, stretching, pose, lotus, serene, balance, United States, Virginia, Alexandria",
+   "page": "https://pixabay.com/photos/yoga-meditation-exercise-health-682326/",
+   "user": "532Yoga",
+   "w": 3264,
+   "h": 2448
+  },
+  {
+   "file": "p5_1.jpg",
+   "type": "photo",
+   "query": "meal prep kitchen",
+   "tags": "couple, cooking, kitchen, food, preparation, home, together, woman, man, vegetable, pasta, spaghetti, knife, cutting-board, countertop, meal, domestic, smile, onion, zucchini",
+   "page": "https://pixabay.com/photos/happy-valentines-day-woman-man-1979272/",
+   "user": "089photoshootings",
+   "w": 5760,
+   "h": 3840
+  },
+  {
+   "file": "p5_2.jpg",
+   "type": "photo",
+   "query": "meal prep kitchen",
+   "tags": "dumpling, pierogi, vareniki, dough, filling, homemade, cooking, baking, pastry, flour, egg, rolling-pin, board, rustic, kitchen, traditional, raw, food, preparation, meal",
+   "page": "https://pixabay.com/photos/cooking-pies-vareniki-pelmeni-cook-2132874/",
+   "user": "Daria-Yakovleva",
+   "w": 5676,
+   "h": 3784
+  },
+  {
+   "file": "p5_3.jpg",
+   "type": "photo",
+   "query": "meal prep kitchen",
+   "tags": "chef, restaurant, kitchen, cooking, seafood, prawn, shrimp, plate, meal, gourmet, preparation, culinary, uniform, spatula, serving, appetizer, dining, teppanyaki, grill, food",
+   "page": "https://pixabay.com/photos/restaurant-cooking-chef-kitchen-1284351/",
+   "user": "Pexels",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p5_4.jpg",
+   "type": "photo",
+   "query": "meal prep kitchen",
+   "tags": "avocado, egg, mushroom, spinach, scallion, chive, jalapeno, tomato, cutting-board, knife, ingredient, cooking, kitchen, healthy, fresh, vegetable, herb, skillet, top-view, meal-prep, United States, Portland, Oregon",
+   "page": "https://pixabay.com/photos/avocado-chopping-board-ingredients-1838785/",
+   "user": "Pexels",
+   "w": 2428,
+   "h": 2428
+  },
+  {
+   "file": "p5_5.jpg",
+   "type": "photo",
+   "query": "meal prep kitchen",
+   "tags": "spaghetti, pasta, uncooked, dry, hand, holding, pot, boiling, water, cooking, kitchen, ingredient, italian, cuisine, food, meal, preparation, stovetop, closeup, noodle",
+   "page": "https://pixabay.com/photos/spaghetti-pasta-boiling-water-569067/",
+   "user": "JESHOOTS-com",
+   "w": 4000,
+   "h": 2667
+  },
+  {
+   "file": "p6_1.jpg",
+   "type": "photo",
+   "query": "african american man laptop",
+   "tags": "man, hand, writing, note, notepad, pen, desk, laptop, office, workspace, business, planning, meeting, schedule, idea, strategy, productivity, close-up, work, professional",
+   "page": "https://pixabay.com/photos/man-write-plan-desk-notes-pen-593333/",
+   "user": "StartupStockPhotos",
+   "w": 4604,
+   "h": 2722
+  },
+  {
+   "file": "p6_2.jpg",
+   "type": "photo",
+   "query": "african american man laptop",
+   "tags": "laptop, typing, keyboard, workspace, desk, office, business, work, computer, notebook, document, pen, coffee, tea, hands, woman, freelance, study, planning, technology",
+   "page": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "p6_3.jpg",
+   "type": "photo",
+   "query": "african american man laptop",
+   "tags": "laptop, typing, workspace, desk, coffee, mug, notebook, pen, smartphone, woman, office, work, computer, keyboard, screen, planning, startup, business, technology, indoor",
+   "page": "https://pixabay.com/photos/student-typing-keyboard-text-woman-849822/",
+   "user": "StartupStockPhotos",
+   "w": 3000,
+   "h": 2000
+  },
+  {
+   "file": "p6_4.jpg",
+   "type": "photo",
+   "query": "african american man laptop",
+   "tags": "student, woman, laptop, stress, anxiety, study, learning, homework, education, glasses, desk, pencil, biting, tension, frustration, overwork, burnout, computer, indoor, workspace",
+   "page": "https://pixabay.com/photos/laptop-woman-education-study-young-3087585/",
+   "user": "JESHOOTS-com",
+   "w": 5472,
+   "h": 3648
+  },
+  {
+   "file": "p6_5.jpg",
+   "type": "photo",
+   "query": "african american man laptop",
+   "tags": "smartphone, laptop, keyboard, hand, woman, office, workspace, business, technology, communication, typing, desk, mobile, device, closeup, freelance, remote-work, notebook, indoors, connection",
+   "page": "https://pixabay.com/photos/office-business-accountant-620822/",
+   "user": "Firmbee",
+   "w": 4288,
+   "h": 2848
+  }
+ ]
+}
